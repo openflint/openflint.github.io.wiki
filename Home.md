@@ -14,8 +14,7 @@ curl -X POST -H "Content-Type: application/json" \
 -d '{"type": "launch", "app_info": {"url": "http://openflint.org/hello-world-sample/index.html", "useIpc": false, "maxInactive": 30000}}' \
 http://localhost:9431/apps/~HelloWorld
 ```
-
-## 
+Click here to get more sample apps.
 
 ## Architecture
 ![Flint Architecture Chart](http://openflint.org/assets/images/flint-arch.png)
@@ -25,7 +24,10 @@ http://localhost:9431/apps/~HelloWorld
 
 ## Documents
 Please refer to Flint protocol documents at (https://github.com/openflint/flingd-coffee/tree/master/doc)
- 
+
+## SDK
+Flint provides developers both sender SDK and receiver SDK. Sender SDK is provided on multiple platforms, and Receiver SDK is provided on Firefox OS in JavaScript. 
+
 ## Reference Product
 ### [Matchstick](http://matchstick.tv)
 Matchstick is the first reference product of Flint technology, and also the product is the world's first open software and hardware HDMI streaming stick based on [Firefox OS](https://www.mozilla.org/en-US/firefox/os/). Flint chose Firefox OS as its first supported OS is because of the great HTML5 web app support on Firefox OS.
