@@ -11,7 +11,7 @@ git clone git://github.com/openflint/flingd-coffee.git
 cd flingd-coffee; npm install
 ./bin/flingd
 ```
-Flint says Hello World in bash:
+Sample App: Flint says Hello World:
 ``` bash
 # Launch the Hello World, and stop in 30s
 curl -X POST -H "Content-Type: application/json" \
