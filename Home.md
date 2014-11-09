@@ -6,6 +6,17 @@
 
 ### Overview
 Fling Daemon is the core service of Flint. Currently a CoffeeScript project is ready for development and test.
+``` bash
+git clone git://github.com/openflint/flingd-coffee.git
+cd flingd-coffee; npm install
+./bin/flingd
+```
+Flint says Hello World in bash:
+``` bash
+# Launch the Hello World, and stop in 30s
+curl -X POST -H "Content-Type: application/json" \
+-d '{"type": "launch", "app_info": {"url": "http://openflint.org/hello-world-sample/index.html", "useIpc": false, "maxInactive": 30000}}' \
+http://localhost:9431/apps/~HelloWorld
+```
 
-    git clone 
-    
+### Archtecture
