@@ -15,14 +15,20 @@ curl -X POST -H "Content-Type: application/json" \
 http://localhost:9431/apps/~HelloWorld
 ```
 
+## 
+
 ## Architecture
 ![Flint Architecture Chart](http://openflint.org/assets/images/flint-arch.png)
 * Sender app can discover and launch apps on receiver devices with DIAL server. 
 * After receiver app launched, we provide a reference WebSocket based communication mechanism between receiver app and sender app
 * 3rd party can also use their preferred real time communication protocol
 
+## Documents
+Please refer to Flint protocol documents at (https://github.com/openflint/flingd-coffee/tree/master/doc)
+ 
 ## Reference Product
 ### [Matchstick](http://matchstick.tv)
 Matchstick is the first reference product of Flint technology, and also the product is the world's first open software and hardware HDMI streaming stick based on [Firefox OS](https://www.mozilla.org/en-US/firefox/os/). Flint chose Firefox OS as its first supported OS is because of the great HTML5 web app support on Firefox OS.
 #### Matchstick Architecture
 ![Matchstick Architecture Chart](http://openflint.org/assets/images/matchstick-arch.png)
+To get more details about how to play with Matchstick dongle, please refer to (https://github.com/flingone/B2G-FlingOne/wiki) 
