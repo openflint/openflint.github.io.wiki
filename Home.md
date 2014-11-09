@@ -5,7 +5,7 @@
 * Integrate Flint SDK into your mobile or web app to fling your content across multiple platforms (Android, iOS, HTML5 etc.) onto the big screen.
 
 ### Overview
-Fling Daemon is the core service of Flint. Currently a CoffeeScript project is ready for development and test.
+Fling Daemon is the core service of Flint. Currently a CoffeeScript based project is ready for development and test.
 ``` bash
 git clone git://github.com/openflint/flingd-coffee.git
 cd flingd-coffee; npm install
@@ -19,4 +19,8 @@ curl -X POST -H "Content-Type: application/json" \
 http://localhost:9431/apps/~HelloWorld
 ```
 
-### Archtecture
+### Architecture
+![Flint Architecture Chart](http://openflint.org/assets/images/flint-arch.png)
+* Sender app can discover and launch apps on receiver devices with DIAL server. 
+* After receiver app launched, we provide a reference WebSocket based communication mechanism between receiver app and sender app
+* 3rd party can also use their preferred real time communication protocol
