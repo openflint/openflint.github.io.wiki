@@ -14,18 +14,15 @@ curl -X POST -H "Content-Type: application/json" \
 -d '{"type": "launch", "app_info": {"url": "http://openflint.github.io/hello-world-sample/index.html", "useIpc": false, "maxInactive": 30000}}' \
 http://localhost:9431/apps/~HelloWorld
 ```
-## Samples
-* Music Visualizer (https://github.com/openflint/audio-visualizer-sample)
-* Screen Sharing (https://github.com/openflint/screen-sharing-sample)
-* Web Media Player (https://github.com/openflint/web-media-player-sample)
-* HTML5 Game 
-* XBMC
-
 ## Architecture
 ![Flint Architecture Chart](http://openflint.github.io/assets/images/flint-arch.png)
 * Sender app can discover and launch apps on receiver devices with DIAL server. 
 * After receiver app launched, we provide a reference WebSocket based communication mechanism between receiver app and sender app
 * 3rd party can also use their preferred real time communication protocol
-
-
+## Samples
+* Music Visualizer (https://github.com/openflint/audio-visualizer-sample)
+* Screen Sharing (https://github.com/openflint/screen-sharing-sample)
+* Web Media Player (https://github.com/openflint/web-media-player-sample)
+* HTML5 Game (https://github.com/openflint/web-face-mask-game-demo)
+* XBMC
 
