@@ -28,3 +28,5 @@ http://localhost:9431/apps/~HelloWorld
 * HTML5 Game (https://github.com/openflint/web-face-mask-game-demo)
 * XBMC
 
+## Docs
+Please refer to Flint protocol documents at (https://github.com/openflint/flingd-coffee/tree/master/doc)
