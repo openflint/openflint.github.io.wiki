@@ -14,7 +14,12 @@ curl -X POST -H "Content-Type: application/json" \
 -d '{"type": "launch", "app_info": {"url": "http://openflint.github.io/hello-world-sample/index.html", "useIpc": false, "maxInactive": 30000}}' \
 http://localhost:9431/apps/~HelloWorld
 ```
-Click here to get more sample apps.
+## Samples
+* Music Visualizer (https://github.com/openflint/audio-visualizer-sample)
+* Screen Sharing (https://github.com/openflint/screen-sharing-sample)
+* Web Media Player (https://github.com/openflint/web-media-player-sample)
+* HTML5 Game 
+* XBMC
 
 ## Architecture
 ![Flint Architecture Chart](http://openflint.github.io/assets/images/flint-arch.png)
