@@ -22,10 +22,13 @@ http://localhost:9431/apps/~HelloWorld
 * 3rd party can also use their preferred real time communication protocol  
 
 ## Samples
-* Music Visualizer (https://github.com/openflint/audio-visualizer-sample)
-* Screen Sharing (https://github.com/openflint/screen-sharing-sample)
-* Web Media Player (https://github.com/openflint/web-media-player-sample)
-* HTML5 Game (https://github.com/openflint/web-face-mask-game-demo)
+* Music Visualizer -HTML5 (https://github.com/openflint/audio-visualizer-sample)
+* Screen Sharing -HTML5 (https://github.com/openflint/screen-sharing-sample)
+* Web Media Player -HTML5 (https://github.com/openflint/web-media-player-sample)
+* Draw eyes Game -HTML5 (https://github.com/openflint/web-face-mask-game-demo)
+* Dice Game -Android (https://github.com/openflint/dice-game-demo)
+* Fling Video -Android (https://github.com/openflint/fling_videos_sender_android）
+* Fling Video -iOS (https://github.com/openflint/fling_videos_sender_ios)
 * XBMC
 
 ## Docs
