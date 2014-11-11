@@ -1,6 +1,6 @@
 * "Overview":/openflint/openflint.github.io/wiki
 * "Protocol Interface Documents":/openflint/openflint.github.io/wiki/Protocol-Interface-Documents
-* "Reference Product":/openflint/openflint.github.io/wiki/Reference-Product
+* "Matchstick":/openflint/openflint.github.io/wiki/Matchstick
 * "SDK":https://github.com/openflint/openflint.github.io/wiki/SDK
 
 
