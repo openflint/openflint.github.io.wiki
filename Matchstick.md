@@ -3,3 +3,5 @@ Matchstick is the first reference product of Flint technology, and also the prod
 #### Matchstick Architecture
 ![Matchstick Architecture Chart](http://openflint.github.io/assets/images/matchstick-arch.png)  
 To get more details about how to play with Matchstick dongle, please refer to (https://github.com/flingone/B2G-FlingOne/wiki) 
+#### Matchstick Firmware
+To get the latest Matchstick firmware, please refer to (https://github.com/flingone/B2G-FlingOne/wiki/Matchstick-Firmware)
