@@ -1,6 +1,7 @@
+## Overview
+
 **[Flint](https://github.com/openflint) is an open source and easy-to-use technology that enables discovery, launching and communication between apps of multi-screen devices.** [DIAL](http://www.dial-multiscreen.org/) protocol is implemented in Flint to provide the sender app on mobile devices (Phone, Tablet, Laptop etc.) to discover and launch the receiver app on big screen. Multiple communication mechanisms (WebSocket, SockIO, WebRTC etc.) can be introduced into Flint between sender apps and receiver apps. You can integrate Flint SDK into your mobile or web app to fling your content across multiple platforms (Android, iOS, HTML5 etc.) onto the big screen. [Matchstick](http://matchstick.tv) dongle is the first reference product based on Flint technology, and it is also an open source project on [GitHub](https://github.com/flingone). 
 
-## Overview
 Fling Daemon is the core service of Flint. Currently a CoffeeScript based [flingd-coffee](https://github.com/openflint/flingd-coffee) is ready for development and test.
 ``` bash
 git clone git://github.com/openflint/flingd-coffee.git
@@ -18,7 +19,8 @@ http://localhost:9431/apps/~HelloWorld
 ![Flint Architecture Chart](http://openflint.github.io/assets/images/flint-arch.png)
 * Sender app can discover and launch apps on receiver devices with DIAL server. 
 * After receiver app launched, we provide a reference WebSocket based communication mechanism between receiver app and sender app
-* 3rd party can also use their preferred real time communication protocol
+* 3rd party can also use their preferred real time communication protocol  
+
 ## Samples
 * Music Visualizer (https://github.com/openflint/audio-visualizer-sample)
 * Screen Sharing (https://github.com/openflint/screen-sharing-sample)
