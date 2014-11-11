@@ -1,5 +1,5 @@
 * "Overview":/openflint/openflint.github.io/wiki
 * "Matchstick":/openflint/openflint.github.io/wiki/Matchstick
-* "SDK":https://github.com/openflint/openflint.github.io/wiki/SDK
+* "SDK":/openflint/openflint.github.io/wiki/SDK
 
 
