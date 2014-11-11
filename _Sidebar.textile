@@ -1,5 +1,6 @@
 * "Home":/openflint/openflint.github.io/wiki
-* "Protocol Interface Documents":/openflint/openflint.github.io/wiki#Protocol-Interface-Documents
+* "Protocol Interface Documents":/openflint/openflint.github.io/wiki/Protocol-Interface-Documents
 * "Reference Product":/openflint/openflint.github.io/wiki/Reference-Product
 * "SDK":https://github.com/openflint/openflint.github.io/wiki/SDK
+
 
