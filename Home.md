@@ -27,7 +27,7 @@ http://localhost:9431/apps/~HelloWorld
 * After receiver app launched, we provide a reference WebSocket based communication mechanism between receiver app and sender app
 * 3rd party can also use their preferred real time communication protocol
 
-## Documents
+## Protocol Interface Documents
 Please refer to Flint protocol documents at (https://github.com/openflint/flingd-coffee/tree/master/doc)
 
 ## SDK
