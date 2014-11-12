@@ -1,5 +1,7 @@
 * "Flint":/openflint/openflint.github.io/wiki
 * "Matchstick":/openflint/openflint.github.io/wiki/Matchstick
+    * "Flashing Instructions":/openflint/openflint.github.io/wiki/Flashing-Instructions-for-Matchstick
+    * "Build Your Matchstick":
 * "SDK":/openflint/openflint.github.io/wiki/SDK
 
 
