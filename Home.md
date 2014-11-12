@@ -31,5 +31,8 @@ http://localhost:9431/apps/~HelloWorld
 * Fling Video -iOS (https://github.com/openflint/fling_videos_sender_ios)
 * XBMC
 
-## Docs
-Please refer to Flint protocol documents at (https://github.com/openflint/flingd-coffee/tree/master/doc/fling)
+## To Develop Your Flint App
+* [Developer Guide](Developer Guide for Flint)
+* [Download API Libraries](Download API Libraries)
+* [API Reference](API Reference)
+* [Flint Protocol Docs](Flint Protocol Docs)
