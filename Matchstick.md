@@ -6,7 +6,7 @@ Matchstick is the first reference product using [Flint](/openflint/openflint.git
 * The Fling Daemon is the core service of [Flint](/openflint/openflint.github.io/wiki). Gaia System app communicates with it to perform the receiver app management.
 * Receiver apps include common web apps, and privileged Firefox OS apps
 
-### Developers Guide
+### Developer Guide
 * [Building Your Apps](Developer Guide for Flint)
 * [Flashing Instructions](Flashing Instructions for Matchstick)
 * [Build Your Matchstick](Build Your Matchstick)
