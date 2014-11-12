@@ -4,7 +4,7 @@
         * Android App
         * iOS App
         * Receiver App
-    * [SDK Download](Flint SDK)
+    * [Download API Libraries](Download API Libraries)
     * [API Reference](API Reference)
 * [Matchstick](Matchstick)
     * [Flashing Instructions](Flashing Instructions for Matchstick)
