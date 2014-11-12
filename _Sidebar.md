@@ -3,6 +3,6 @@
     * [Flashing Instructions](Flashing Instructions for Matchstick)
     * [Build Your Matchstick](Build Your Matchstick)
     * [Setup USB Mode](Setup USB Mode for Matchstick)
-* [SDK](SDK)
+* [Flint SDK](Flint SDK)
 
 
