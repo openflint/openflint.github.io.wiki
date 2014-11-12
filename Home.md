@@ -21,15 +21,21 @@ http://localhost:9431/apps/~HelloWorld
 * After receiver app launched, we provide a reference WebSocket based communication mechanism between receiver app and sender app
 * 3rd party can also use their preferred real time communication protocol  
 
-## Samples
-* Music Visualizer -HTML5 (https://github.com/openflint/audio-visualizer-sample)
-* Screen Sharing -HTML5 (https://github.com/openflint/screen-sharing-sample)
-* Web Media Player -HTML5 (https://github.com/openflint/web-media-player-sample)
-* Draw eyes Game -HTML5 (https://github.com/openflint/web-face-mask-game-demo)
-* Dice Game -Android (https://github.com/openflint/dice-game-demo)
-* Fling Video -Android (https://github.com/openflint/fling_videos_sender_android）
-* Fling Video -iOS (https://github.com/openflint/fling_videos_sender_ios)
-* XBMC
+## Sample Apps
+* [Audio Visualizer HTML5](https://github.com/openflint/audio-visualizer-sample)
+    * Run (http://openflint.github.io/audio-visualizer-sample/sender_app/index.html) in Firefox or Chrome browser
+* [Web Media Player HTML5](https://github.com/openflint/web-media-player-sample)
+    * Run (http://openflint.github.io/web-face-mask-game-demo/sender.html) in Firefox or Chrome browser
+* [Face Mask Game HTML5](https://github.com/openflint/web-face-mask-game-demo)
+    * Run (http://openflint.github.io/web-face-mask-game-demo/sender.html) in Firefox or Chrome browser
+* [Screen Sharing](https://github.com/openflint/screen-sharing-sample): Ongoing
+    * Install the [Matchstick Assistant Addon]() in Firefox browser
+    * Or Install the [Matchstick Assistant Plugin]() in Chrome browser
+    * Run (http://openflint.github.io/screen-sharing-sample/index.html) in Firefox or Chrome browser
+* [Dice Game Android](https://github.com/openflint/dice-game-demo)
+    * Download [Dice Game APK]() and install to your Android phone or tablet
+* [Fling Video Android](https://github.com/openflint/fling_videos_sender_android）
+    * Download [Fling Video APK]() and install to your Android phone or tablet
 
 ## To Develop Your Flint App
 * [Developer Guide](Developer Guide for Flint)
