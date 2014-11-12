@@ -1,4 +1,4 @@
-* "Overview":/openflint/openflint.github.io/wiki
+* "Flint":/openflint/openflint.github.io/wiki
 * "Matchstick":/openflint/openflint.github.io/wiki/Matchstick
 * "SDK":/openflint/openflint.github.io/wiki/SDK
 
