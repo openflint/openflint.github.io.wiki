@@ -6,6 +6,7 @@
         * Receiver App
     * [Download API Libraries](Download API Libraries)
     * [API Reference](API Reference)
+    * [Flint Protocol Docs](Flint Protocol Docs)
 * [Matchstick](Matchstick)
     * [Flashing Instructions](Flashing Instructions for Matchstick)
     * [Build Your Matchstick](Build Your Matchstick)
