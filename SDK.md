@@ -1,1 +1,0 @@
-Flint provides developers both sender SDK and receiver SDK. Sender SDK is provided on multiple platforms, and Receiver SDK is provided on Firefox OS in JavaScript. 
