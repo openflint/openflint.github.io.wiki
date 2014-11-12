@@ -11,7 +11,7 @@ There are two methods to flash your device:
 #### Real geeks steps:
 * Copy "rockdev" to windows (or map a network drive from linux to windows)
 * Double click "rockdev\AndroidTool.exe" to run the flash application
-* Change the Loader Image to RK30xxLoader(L)_V0.02_PRELIMINARY_EMMC_ONLY.bin
+* Change the Loader Image to "rockdev\RK30xxLoader(L)_V0.02_PRELIMINARY_EMMC_ONLY.bin"
 * Press recovery key of the device and plug in the USB cable
 * Wait for the Rockusb interface enumerates in windows
 * You need install driver under "rockdev\Driver" for the 1st time
