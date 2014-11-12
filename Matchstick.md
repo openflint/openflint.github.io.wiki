@@ -5,5 +5,6 @@ Matchstick is the first reference product using [Flint](/openflint/openflint.git
 * Matchstick provides settings apps on multiple platforms for [user setup](http://matchstick.tv/setup). The Config Daemon running in the dongle to serve the setting requests and forward it to the Home Screen to perform real settings.
 * The Fling Daemon is the core service of [Flint](/openflint/openflint.github.io/wiki). Gaia System app communicates with it to perform the receiver app management.
 * Receiver apps include common web apps, and privileged Firefox OS apps
+
 ### Developers Guide
-Please refer to (/openflint/openflint.github.io/wiki).
+* 
