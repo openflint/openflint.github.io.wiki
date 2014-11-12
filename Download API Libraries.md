@@ -12,7 +12,7 @@ Here you can download the APIs that will enable your application to fling conten
 #### Receiver API library
 Flint Receiver API: include **//openflint.github.io/flint-receiver-sdk/receiver.js** in your receiver application.
 ```html
-<script src="http://openflint.github.io/flint-receiver-sdk/receiver.js"></script>
+<script src="//openflint.github.io/flint-receiver-sdk/receiver.js"></script>
 ```
 #### Sample apps
 Some sample apps to help you get started are available on GitHub.
