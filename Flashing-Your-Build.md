@@ -7,6 +7,7 @@ There are two methods to flash your device:
 * Wait for the Rockusb interface enumerates in windows
 * You need install driver under "rockdev\Driver" for the 1st time
 * Click Run button in AndroidTool to flash
+
 #### Real geeks steps:
 * Copy "rockdev" to windows (or map a network drive from linux to windows)
 * Double click "rockdev\AndroidTool.exe" to run the flash application
