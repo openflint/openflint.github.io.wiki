@@ -1,5 +1,5 @@
 * [Flint](Home)
-    * Developer Guide
+    * [Developer Guide](Developer Guides for Flint)
         * HTML5 App
         * Android App
         * iOS App
