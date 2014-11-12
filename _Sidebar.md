@@ -1,5 +1,11 @@
 * [Flint](Home)
-    * [SDK](Flint SDK)
+    * Developer Guide
+        * HTML5 App
+        * Android App
+        * iOS App
+        * Receiver App
+    * [SDK Download](Flint SDK)
+    * [API Reference](API Reference)
 * [Matchstick](Matchstick)
     * [Flashing Instructions](Flashing Instructions for Matchstick)
     * [Build Your Matchstick](Build Your Matchstick)
