@@ -7,4 +7,6 @@ Matchstick is the first reference product using [Flint](/openflint/openflint.git
 * Receiver apps include common web apps, and privileged Firefox OS apps
 
 ### Developers Guide
-* 
+* [Flashing Instructions](Flashing Instructions for Matchstick)
+* [Build Your Matchstick](Build Your Matchstick)
+* [Setup USB Mode](Setup USB Mode for Matchstick)
