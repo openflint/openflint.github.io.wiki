@@ -8,7 +8,7 @@ git clone git://github.com/openflint/flingd-coffee.git
 cd flingd-coffee; npm install
 ./bin/flingd
 ```
-Or you may have a Matchstick dongle 
+Or if you have a Matchstick dongle and connected to your Wifi network, the Fling Daemon is already built in the dongle. 
 Sample App "Flint says Hello World" is only 1 line:
 ``` bash
 # Launch the Hello World, and stop in 30s
