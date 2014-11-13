@@ -1,24 +1,24 @@
 ## Overview
 
-**[Flint](https://github.com/openflint) builtin [Matchstick](http://matchstick.tv) is an open source and easy-to-use technology that enables discovery, launching and communication between apps of multi-screen devices.** [DIAL](http://www.dial-multiscreen.org/) protocol is implemented in Flint to provide the sender app on mobile devices (Phone, Tablet, Laptop etc.) to discover and launch the receiver app on big screen. Multiple communication mechanisms (WebSocket, SockIO, WebRTC etc.) can be introduced into Flint between sender apps and receiver apps. You can integrate [Flint SDK](Download API Libraries) into your mobile or web app to fling your content across multiple platforms (Android, iOS, HTML5 etc.) onto the big screen. [Matchstick](Matchstick) dongle is the first reference product based on Flint technology, and it is also an open source project to allow developers to build up their own Matchstick dongle. 
+**[Flint](https://github.com/openflint) built in [Matchstick](http://matchstick.tv) is an open source and easy-to-use technology that enables discovery, launching and communication between apps of multi-screen devices.** [DIAL](http://www.dial-multiscreen.org/) protocol is implemented in Flint to provide the sender app on mobile devices (Phone, Tablet, Laptop etc.) to discover and launch the receiver app on big screen. Multiple communication mechanisms (WebSocket, SockIO, WebRTC etc.) can be introduced into Flint between sender apps and receiver apps. You can integrate [Flint SDK](Download API Libraries) into your mobile or web app to fling your content across multiple platforms (Android, iOS, HTML5 etc.) onto the big screen. [Matchstick](Matchstick) dongle is the first reference product based on Flint technology, and it is also an open source project to allow developers to build up their own Matchstick dongle. 
 
-**Fling Daemon** is the core service of Flint. Currently a CoffeeScript based [flingd-coffee](https://github.com/openflint/flingd-coffee) is ready for development and test.
-If you do not have a Matchstick dongle, you can download it on your laptop. Right now Fling Daemon can work on Mac OS and Ubuntu with Chrome browser installed.
+**Fling Daemon** is the core service of Flint. Currently a CoffeeScript based [flingd-coffee](https://github.com/openflint/flingd-coffee) is ready for development and test. If you already have a Matchstick dongle and connected to your Wifi network, the Fling Daemon is built in the dongle. Or if you do not have a Matchstick dongle, you can download it on your laptop. Right now Fling Daemon can work on Mac OS and Ubuntu with Chrome browser installed.
+
+**Get Fling Daemon source code and run on your laptop**
 ``` bash
-# Download flingd-coffee source code and install locally
 git clone git://github.com/openflint/flingd-coffee.git
 cd flingd-coffee; npm install
 ./bin/flingd
 ```
-Or if you already have a Matchstick dongle and connected to your Wifi network, the Fling Daemon is built in the dongle. 
 
-Most simplest sample app "Flint says Hello World" is only **one** line:
+"Hello World" app is only **one** line:
 ``` bash
 # Launch the Hello World, and stop in 30s
 curl -X POST -H "Content-Type: application/json" \
 -d '{"type": "launch", "app_info": {"url": "http://openflint.github.io/hello-world-sample/index.html", "useIpc": false, "maxInactive": 30000}}' \
 http://localhost:9431/apps/~HelloWorld
 ```
+
 ## Architecture
 ![Flint Architecture Chart](http://openflint.github.io/assets/images/flint-arch.png)
 * Sender app can discover and launch apps on receiver devices with DIAL server. 
