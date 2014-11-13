@@ -35,7 +35,7 @@ http://localhost:9431/apps/~HelloWorld
 * [Dice Game Android](https://github.com/openflint/dice-game-demo)
     * Download [Dice Game APK](http://openflint.github.io/dice-game-demo/dice-game-demo.apk) and install to your Android phone or tablet
 * [Simple Player Android](https://github.com/openflint/simple-player-demo)
-    * Download [Fling Video APK](http://openflint.github.io/simple-player-demo/simple-player-demo.apk) and install to your Android phone or tablet
+    * Download [Simple Player APK](http://openflint.github.io/simple-player-demo/simple-player-demo.apk) and install to your Android phone or tablet
 * [Fling Video Android](https://github.com/openflint/fling_videos_sender_android)
     * Download [Fling Video APK]() and install to your Android phone or tablet
 
