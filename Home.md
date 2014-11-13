@@ -1,6 +1,6 @@
 ## Overview
 
-**[Flint](https://github.com/openflint) is an open source and easy-to-use technology that enables discovery, launching and communication between apps of multi-screen devices.** [DIAL](http://www.dial-multiscreen.org/) protocol is implemented in Flint to provide the sender app on mobile devices (Phone, Tablet, Laptop etc.) to discover and launch the receiver app on big screen. Multiple communication mechanisms (WebSocket, SockIO, WebRTC etc.) can be introduced into Flint between sender apps and receiver apps. You can integrate [Flint SDK](Download API Libraries) into your mobile or web app to fling your content across multiple platforms (Android, iOS, HTML5 etc.) onto the big screen. [Matchstick](http://github.com/openflint/openflint.github.io/wiki/Matchstick) dongle is the first reference product based on Flint technology, and it is also an open source project on [GitHub](https://github.com/flingone). 
+**[Flint](https://github.com/openflint) builtin [Matchstick](http://matchstick.tv) is an open source and easy-to-use technology that enables discovery, launching and communication between apps of multi-screen devices.** [DIAL](http://www.dial-multiscreen.org/) protocol is implemented in Flint to provide the sender app on mobile devices (Phone, Tablet, Laptop etc.) to discover and launch the receiver app on big screen. Multiple communication mechanisms (WebSocket, SockIO, WebRTC etc.) can be introduced into Flint between sender apps and receiver apps. You can integrate [Flint SDK](Download API Libraries) into your mobile or web app to fling your content across multiple platforms (Android, iOS, HTML5 etc.) onto the big screen. [Matchstick](Matchstick) dongle is the first reference product based on Flint technology, and it is also an open source project. 
 
 Fling Daemon is the core service of Flint. Currently a CoffeeScript based [flingd-coffee](https://github.com/openflint/flingd-coffee) is ready for development and test.
 ``` bash
@@ -8,6 +8,7 @@ git clone git://github.com/openflint/flingd-coffee.git
 cd flingd-coffee; npm install
 ./bin/flingd
 ```
+Or you may have a Matchstick dongle 
 Sample App "Flint says Hello World" is only 1 line:
 ``` bash
 # Launch the Hello World, and stop in 30s
