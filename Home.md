@@ -37,7 +37,7 @@ http://localhost:9431/apps/~HelloWorld
 * [Simple Player Android](https://github.com/openflint/simple-player-demo)
     * Download [Simple Player APK](http://openflint.github.io/simple-player-demo/simple-player-demo.apk) and install to your Android phone or tablet
 * [Fling Video Android](https://github.com/openflint/fling_videos_sender_android)
-    * Download [Fling Video APK]() and install to your Android phone or tablet
+    * Download [Fling Video APK](http://openflint.github.io/fling_videos_sender_android/fling_videos_sender_android.apk) and install to your Android phone or tablet
 
 ## To Develop Your Flint App
 * [Developer Guide](Developer Guide for Flint)
