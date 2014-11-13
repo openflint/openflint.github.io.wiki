@@ -1,9 +1,9 @@
 * [Flint](Home)
     * [Developer Guide](Developer Guide for Flint)
-        * HTML5 App - ongoing
-        * Android App - ongoing
-        * iOS App - ongoing
-        * Receiver App - ongoing
+        * HTML5 App
+        * Android App
+        * iOS App
+        * Receiver App
     * [Download API Libraries](Download API Libraries)
     * [Sample Apps]()
     * [API Reference](API Reference)
