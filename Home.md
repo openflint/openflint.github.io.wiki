@@ -51,8 +51,8 @@ http://localhost:9431/apps/~HelloWorld
     * iOS App
     * Receiver App
 * [API Libraries](API Libraries)
-    * [Download API Libraries](API Libraries#Download API Libraries)
-    * [API Reference](API Libraries#API Reference)
-    * [Sample Apps](API Libraries#Sample Apps)
+    * [Download API Libraries](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#download-api-libraries)
+    * [API Reference](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#api-reference)
+    * [Sample Apps](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#sample-apps)
 * [Flint Protocol Docs](Flint Protocol Docs)
     * Developers Customized SDK Guide - Ongoing
