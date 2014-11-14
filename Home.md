@@ -48,4 +48,6 @@ http://localhost:9431/apps/~HelloWorld
 * [Developer Guide](Developer Guide for Flint)
 * [Download API Libraries](Download API Libraries)
 * [API Reference](API Reference)
+* [Sample Apps](Sample Apps)
 * [Flint Protocol Docs](Flint Protocol Docs)
+* Developers Customized SDK Guide - Ongoing
