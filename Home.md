@@ -46,7 +46,7 @@ http://localhost:9431/apps/~HelloWorld
     * Download [Fling Video APK](http://openflint.github.io/fling_videos_sender_android/fling_videos_sender_android.apk) and install to your Android phone or tablet
 
 ## To Develop Your Flint App
-* [Developer Guide](Developer Guide for Flint)
+* [Developer's Guide](Developer Guide for Flint)
     * HTML5 App - Ongoing
     * Android App - Ongoing
     * iOS App - Ongoing
