@@ -38,4 +38,23 @@ The receiver app is an HTML5 application running on the receiver device. The API
 ***
 
 # Sample apps
-Some sample apps to help you get started are available on GitHub.
+## Audio Visualizer: To play selected audio on the Matchstick dongle with graphic visualizer
+* Author: [xianfengwang](https://github.com/xianfengwang)
+* Run: (http://openflint.github.io/audio-visualizer-sample/sender_app/index.html)
+* Project: (https://github.com/openflint/audio-visualizer-sample)
+* Sender app can work on Firefox and Chrome browsers, but need to input the receiver device IP address.
+
+## Face Mask Game: To show how face detection working with Matchstick
+* Author: [tianye](https://github.com/tianye)
+* Run: (http://openflint.github.io/web-face-mask-game-demo/sender.html)
+* Project: (https://github.com/openflint/web-face-mask-game-demo)
+* Sender app can work on Firefox and Chrome browsers, but need to input the receiver device IP address.
+
+## Screen and webcam mirroring: To mirror your laptop screen or webcam to the Matchstick dongle
+* Author: [jianglu](https://github.com/jianglu)
+* Run: (https://openflint.github.io/screen-sharing-sample/index.html)
+* Project: (https://github.com/openflint/screen-sharing-sample)
+* Sender app can work on Firefox and Chrome browser, Matchstick discovery in browser was implemented in this sample.
+
+
+
