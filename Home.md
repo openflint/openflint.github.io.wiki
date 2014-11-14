@@ -50,8 +50,9 @@ http://localhost:9431/apps/~HelloWorld
     * Android App
     * iOS App
     * Receiver App
-* [Download API Libraries](Download API Libraries)
-* [API Reference](API Reference)
-* [Sample Apps](Sample Apps)
+* [API Libraries](API Libraries)
+    * [Download API Libraries](API Libraries#Download API Libraries)
+    * [API Reference](API Libraries#API Reference)
+    * [Sample Apps](API Libraries#Sample Apps)
 * [Flint Protocol Docs](Flint Protocol Docs)
     * Developers Customized SDK Guide - Ongoing
