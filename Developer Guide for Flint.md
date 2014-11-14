@@ -3,8 +3,8 @@
 ![Flint SDK Chart](http://openflint.github.io/assets/images/flint-sdk-arch.png)
 
 Here's what you need to build a Matchstick Flint app.
-* A sender app: written for the HTML5, Android or iOS platform which uses the following Flint APIs:
-    * HTML5 API: Enable a web app to fling contents to receiver device
-    * Android API: Enable an Android app to fling contents to receiver device
-    * iOS API: Enable an iOS app to fling contents to receiver device
-* A receiver app: using receiver JavaScript API to handle the communication messages from the sender application.
+* A sender app: written for the HTML5, Android or iOS platform which uses respective API:
+    * Web Sender App: Using web sender SDK to enable a web app to fling contents to receiver device
+    * Android Sender App: Using Android sender SDK to enable an Android app to fling contents to receiver device
+    * iOS Sender App: Using iOS sender SDK to enable an iOS app to fling contents to receiver device
+* A receiver app: using receiver JavaScript API to handle the communication messages from the sender app
