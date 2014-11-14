@@ -4,9 +4,10 @@
         * Android App
         * iOS App
         * Receiver App
-    * [API Libraries](Download API Libraries)
-        * [API Reference](API Reference)
-        * [Sample Apps]()
+    * [API Libraries](API Libraries)
+        * [Download API Libraries](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#download-api-libraries)
+        * [API Reference](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#api-reference)
+        * [Sample Apps](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#sample-apps)
     * [Flint Protocol Docs](Flint Protocol Docs)
         * Customized SDK
 * [Matchstick](Matchstick)
