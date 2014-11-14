@@ -11,7 +11,7 @@ cd flingd-coffee; npm install
 ./bin/flingd
 ```
 
-"Hello World" app is only **one** line:
+**Hello World** app is only **one** line:
 ``` bash
 # Launch the Hello World, and stop in 30s
 curl -X POST -H "Content-Type: application/json" \
