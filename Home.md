@@ -30,6 +30,7 @@ http://localhost:9431/apps/~HelloWorld
     * Run (http://openflint.github.io/audio-visualizer-sample/sender_app/index.html) in Firefox or Chrome browser
 * [Web Media Player HTML5](https://github.com/openflint/web-media-player-sample)
     * Run (http://openflint.github.io/web-media-player-sample/index.html) in Firefox or Chrome browser
+    * [Flint Player](https://github.com/openflint/flint-player) is the receiver app for the Web Media Player sender app
 * [Face Mask Game HTML5](https://github.com/openflint/web-face-mask-game-demo)
     * Run (http://openflint.github.io/web-face-mask-game-demo/sender.html) in Firefox or Chrome browser
 * [Screen Sharing](https://github.com/openflint/screen-sharing-sample): Ongoing
