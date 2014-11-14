@@ -4,9 +4,9 @@
         * Android App
         * iOS App
         * Receiver App
-    * [Download API Libraries](Download API Libraries)
-    * [Sample Apps]()
-    * [API Reference](API Reference)
+    * [API Libraries](Download API Libraries)
+        * [API Reference](API Reference)
+        * [Sample Apps]()
     * [Flint Protocol Docs](Flint Protocol Docs)
         * Customized SDK
 * [Matchstick](Matchstick)
