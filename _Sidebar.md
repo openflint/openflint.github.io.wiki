@@ -8,7 +8,7 @@
     * [Sample Apps]()
     * [API Reference](API Reference)
     * [Flint Protocol Docs](Flint Protocol Docs)
-    * Customized SDK
+        * Customized SDK
 * [Matchstick](Matchstick)
     * [Flashing Instructions](Flashing Instructions for Matchstick)
     * [Build Your Matchstick](Build Your Matchstick)
