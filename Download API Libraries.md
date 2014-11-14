@@ -17,6 +17,8 @@ Flint Receiver API: include **//openflint.github.io/flint-receiver-sdk/receiver.
 <script src="//openflint.github.io/flint-receiver-sdk/receiver.js"></script>
 ```
 
+***
+
 # API Reference
 The reference provides API documentation for two types of applications:
 * A sender application that manages the user interaction with the content.
@@ -32,6 +34,8 @@ For sender apps, Flint supports development for the Android, iOS and HTML5 with 
 ## Receiver App API Reference
 The receiver app is an HTML5 application running on the receiver device. The API is documented here:
 * Receiver API Reference - coming soon
+
+***
 
 # Sample apps
 Some sample apps to help you get started are available on GitHub.
