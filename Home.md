@@ -36,7 +36,7 @@ http://localhost:9431/apps/~HelloWorld
 * [Screen Sharing](https://github.com/openflint/screen-sharing-sample): Ongoing
     * Install the [Matchstick Assistant Addon]() in Firefox browser
     * Or Install the [Matchstick Assistant Plugin]() in Chrome browser
-    * Run (http://openflint.github.io/screen-sharing-sample/index.html) in Firefox or Chrome browser
+    * Run (https://openflint.github.io/screen-sharing-sample/index.html) in Firefox or Chrome browser
 * [Dice Game Android](https://github.com/openflint/dice-game-demo)
     * Download [Dice Game APK](http://openflint.github.io/dice-game-demo/dice-game-demo.apk) and install to your Android phone or tablet
 * [Simple Player Android](https://github.com/openflint/simple-player-demo)
