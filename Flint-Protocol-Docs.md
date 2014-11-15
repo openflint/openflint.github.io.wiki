@@ -8,11 +8,11 @@ Flint Service supports SSDP protocol which is defined in DIAL protocol, and also
 Flint Service supports query, launch and stop interfaces defined in DIAL and provides more and flexible interfaces for the DIAL based application via additional extensions.
 
 ## API
-* /apps/<appid>: DIAL protocol standard interface; requested by DIAL client
-* /apps/~<appid>: Extension interface based on DIAL protocol; requested by DIAL client
-* /system/control: System control interface, currently only support volume control; requested by DIAL client
-* /apps/<appid>/dial_data: Receive 1st screen application’s data interface; requested by 1st screen application
-* /receiver/~<appid>: Extension interface based on DIAL protocol; requested by 1st screen application
+* `/apps/<appid>`: DIAL protocol standard interface; requested by DIAL client
+* `/apps/~<appid>`: Extension interface based on DIAL protocol; requested by DIAL client
+* `/system/control`: System control interface, currently only support volume control; requested by DIAL client
+* `/apps/<appid>/dial_data`: Receive 1st screen application’s data interface; requested by 1st screen application
+* `/receiver/~<appid>`: Extension interface based on DIAL protocol; requested by 1st screen application
 
 > Flint Rest Service will check **appId** from URL and apply different treatment.
 - `~<appid>`: Follow the extension of DIAL protocol in Flint Rest Service, all extension related descriptions in following paragraphs are only aimed at `~<appid>`.
