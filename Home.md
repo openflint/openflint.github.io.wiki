@@ -4,7 +4,7 @@
 
 **Fling Daemon** is the core service of Matchstick. Currently a CoffeeScript based [flingd-coffee](https://github.com/openflint/flingd-coffee) is ready for development and test. The Fling Daemon is ready to use if you already have a Matchstick dongle connected to your Wifi network. Or if you do not have a Matchstick dongle, you can download it on your laptop. Right now Fling Daemon can work on Mac OS and Ubuntu with Firefox or Chrome browser installed.
 
-For laptop users, please install Nodejs and CoffeeScript at first, and then get Fling Daemon source code and run:
+For laptop users, please install [Nodejs](http://nodejs.org) and [CoffeeScript](http://coffeescript.org) at first, and then get Fling Daemon source code and run:
 ``` bash
 git clone git://github.com/openflint/flingd-coffee.git
 cd flingd-coffee; npm install
