@@ -2,7 +2,7 @@
 Here you can download the APIs that will enable your application to fling content to a large display connected to a flint receiver device. Flint provides developers both sender SDK and receiver SDK. Sender SDK will be provided on multiple platforms including HTML5, Android, iOS etc., and Receiver SDK is provided on Firefox OS in JavaScript. 
 
 ## Sender API libraries
-* HTML5 Sender API - ongoing
+* [HTML5 Sender API](https://github.com/openflint/flint-web-sender-sdk): It is still ongoing, but developers can review the project (https://github.com/openflint/flint-web-sender-sdk).
 * Android Sender API
     * Git Clone the [Flint Android Sender SDK project](https://github.com/openflint/flint-android-sender-sdk)
     * Add the **flint-android-sender-sdk**, **v7-appcompat** and **v7-mediarouter** library to your project. For setup instructions, read [Android Support Library Setup](http://developer.android.com/tools/support-library/setup.html) and be sure you follow the section about [Adding libraries with resources](http://developer.android.com/tools/support-library/setup.html#libs-with-res).
@@ -12,10 +12,14 @@ Here you can download the APIs that will enable your application to fling conten
     * Supports iOS version 7 and later
 
 ## Receiver API library
-Flint Receiver API: include **//openflint.github.io/flint-receiver-sdk/receiver.js** in your receiver application.
-```html
-<script src="//openflint.github.io/flint-receiver-sdk/receiver.js"></script>
-```
+* Flint Receiver API
+    * No need to download to your web server, just include the JavaScript libraries URL into your apps. 
+    ```html
+        <script src="//openflint.github.io/flint-receiver-sdk/v1/receiver.js"></script>
+        <script src="//openflint.github.io/flint-receiver-sdk/v1/receiver_wrapper.js"></script>
+    ```
+    * The **receiver.js** library provides a ReceiverManager based on WebSocket to register your receiver app on Fling Daemon and a MessageChannel also based on WebSocket to communicate with senders without any data wrapper. 
+    * The **receiver_wrapper.js** library provides ReceiverManagerWrapper and MessageBus to make a namespace data wrapper atop the MessageChannel interface; It is used to work with Android/iOS Flint SDK.
 
 ***
 
