@@ -18,20 +18,19 @@ Flint Service supports query, launch and stop interfaces defined in DIAL and pro
 - `~<appid>`: Follow the extension of DIAL protocol in Flint Rest Service, all extension related descriptions in following paragraphs are only aimed at `~<appid>`.
 - `<appid>`: Follow the standard DIAL protocol and register application configuration information to Flint Rest Service.
 
-Acquire Application Status
+## Get Application Status
+* Request
+** Details for this request please refer to References[1] (Section 6.1)
+* Response
+** Details for this response please refer to References[1] (Section 6.1)
+* Extension
+** Currently Flint not support application in `installable` status
+** Flint add a `starting` status. If return http status code is 200, it means that application is in `starting` phase. Should continue to poll some time (such as: 10 seconds) and wait for the application to start up. Should consider an application start up failed if the status has not been changed to `running` status after polling.
+** If DIAL client wants to keep the connection with Flint server after application start up, DIAL client needs to send `ping`/`pong` message. Flint Request Service is based on HTTP stateless connection, so DIAL client needs to send `GET` request to Flint Server regularly (maybe 1-5 seconds) and fill Authorization field in HTTP request header, the value can be acquired from the return result of following `POST` request.
 
-	request
-Please refer to References[1] (Section 6.1)
-	response
-Please refer to References[1] (Section 6.1)
-	extension
-	Fling doesn’t support application with installable status
-	Fling add a starting status, if return http status code is 200, it means that application is in starting up phase. You can continue to poll some time (such as: 10 seconds) and wait for the application completes start up if current status is starting. We could consider application start up failed if the status has not been changed to running status after polling.
-	If DIAL client wants to keep the connection with Fling server after DIAL client start up an application, you need send ping/pong message. Because Fling Request Service is based on HTTP stateless connection, DIAL client need send GET request to Fling Server regularly (maybe 1-5 seconds) and fill Authorization field in http request header, the value can be acquired from the return result of following POST request.
+## Startup Application
 
-Startup Application
-
-	request
+* request
 Please refer to References [1](Section 6.2)
 	response
 Please refer to References [1](Section 6.2)
