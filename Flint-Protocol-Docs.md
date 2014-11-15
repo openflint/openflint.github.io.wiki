@@ -20,13 +20,13 @@ Flint Service supports query, launch and stop interfaces defined in DIAL and pro
 
 ## Get Application Status
 * Request
-** Details for this request please refer to References[1] (Section 6.1)
+    * Details for this request please refer to References[1] (Section 6.1)
 * Response
-** Details for this response please refer to References[1] (Section 6.1)
+    * Details for this response please refer to References[1] (Section 6.1)
 * Extension
-** Currently Flint not support application in `installable` status
-** Flint add a `starting` status. If return http status code is 200, it means that application is in `starting` phase. Should continue to poll some time (such as: 10 seconds) and wait for the application to start up. Should consider an application start up failed if the status has not been changed to `running` status after polling.
-** If DIAL client wants to keep the connection with Flint server after application start up, DIAL client needs to send `ping`/`pong` message. Flint Request Service is based on HTTP stateless connection, so DIAL client needs to send `GET` request to Flint Server regularly (maybe 1-5 seconds) and fill Authorization field in HTTP request header, the value can be acquired from the return result of following `POST` request.
+    * Currently Flint not support application in `installable` status
+    * Flint add a `starting` status. If return HTTP status code is 200, it means that application is in `starting` phase. Should continue to poll some time (such as: 10 seconds) and wait for the application to start up. Should consider an application start up failed if the status has not been changed to `running` status after polling.
+    * If DIAL client wants to keep the connection with Flint server after application start up, DIAL client needs to send `ping`/`pong` message. Flint Request Service is based on HTTP stateless connection, so DIAL client needs to send `GET` request to Flint Server regularly (maybe 1-5 seconds) and fill Authorization field in HTTP request header, the value can be acquired from the return result of following `POST` request.
 
 ## Startup Application
 
