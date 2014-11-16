@@ -1,7 +1,7 @@
 # Overview
 ## Flint Service Discovery
 Flint Service supports SSDP protocol which is defined in DIAL protocol, and also implements mDNS discovery protocol.
-* SSDP: Details for SSDP please refer to Reference [1] (Section 6.1).
+* SSDP: Details for SSDP please refer to Reference [1] (Section 5).
 * mDNS: mDNS will respond to the request with search name as **openflint** and return the URL address and port of DIAL Server. Details for mDNS please refer to Reference [2].
 
 # Flint Rest Service
@@ -102,9 +102,10 @@ Socket.io Server
 
 Peerjs Server
 
-[1] DIAL (http://www.dial-multiscreen.org/dial-protocol-specification/DIAL-2ndScreenProtocol-1.7.pdf)  
-[2] MDNS (http://www.multicastdns.org)  
-[3] DIAL Registry (http://www.dial-multiscreen.org/dial-registry/namespace-database)
+# Reference
+1. DIAL: (http://www.dial-multiscreen.org/dial-protocol-specification/DIAL-2ndScreenProtocol-1.7.pdf)  
+1. MDNS: (http://www.multicastdns.org)  
+1. DIAL Registry: (http://www.dial-multiscreen.org/dial-registry/namespace-database)
 
 Annex
 A. appid
