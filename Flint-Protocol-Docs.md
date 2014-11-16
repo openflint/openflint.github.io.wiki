@@ -1,7 +1,7 @@
 # Overview
 ## Flint Service Discovery
 Flint Service supports SSDP protocol which is defined in DIAL protocol, and also implements mDNS discovery protocol.
-* SSDP: Details for SSDP please refer to Reference [1] (Section 5).
+* SSDP: Details for SSDP please refer to Reference [1] Section 5.
 * mDNS: mDNS will respond to the request with search name as **openflint** and return the URL address and port of DIAL Server. Details for mDNS please refer to Reference [2].
 
 # Flint Rest Service
@@ -14,23 +14,22 @@ Flint Service supports query, launch and stop interfaces defined in DIAL and pro
 * `/apps/<appid>/dial_data`: Receive 1st screen application’s data interface; requested by 1st screen application
 * `/receiver/~<appid>`: Extension interface based on DIAL protocol; requested by 1st screen application
 
-> Flint Rest Service will check **appId** from URL and apply different treatment.
-- `~<appid>`: Follow the extension of DIAL protocol in Flint Rest Service, all extension related descriptions in following paragraphs are only aimed at `~<appid>`.
+> Flint Rest Service will check `appid` from URL and apply different treatment.
+- `~<appid>`: Follow the extension of DIAL protocol in Flint Rest Service, all extension related descriptions in following paragraphs are only target to `~<appid>` applications.
 - `<appid>`: Follow the standard DIAL protocol and register application configuration information to Flint Rest Service.
 
 ## Get Application Status
-* Request
-    * Details for this request please refer to References[1] (Section 6.1)
-* Response
-    * Details for this response please refer to References[1] (Section 6.1)
+* HTTP `GET` Request
+    * Details for this part please refer to References [1] Section 6.1
+* HTTP Response
+    * Details for this part please refer to References [1] Section 6.1
 * Extension
     * Currently Flint not support application in `installable` status
-    * Flint add a `starting` status. If return HTTP status code is 200, it means that application is in `starting` phase. Should continue to poll some time (such as: 10 seconds) and wait for the application to start up. Should consider an application start up failed if the status has not been changed to `running` status after polling.
-    * If DIAL client wants to keep the connection with Flint server after application start up, DIAL client needs to send `ping`/`pong` message. Flint Request Service is based on HTTP stateless connection, so DIAL client needs to send `GET` request to Flint Server regularly (maybe 1-5 seconds) and fill Authorization field in HTTP request header, the value can be acquired from the return result of following `POST` request.
+    * Flint add a `starting` status. If HTTP status code return is 200, it means that application is in `starting` phase. Should continue to poll some time (such as: 10 seconds) and wait for the application to start up. Should consider an application start up failed if the status has not been changed to `running` status after polling.
+    * If DIAL client wants to keep the connection with Flint server after application start up, DIAL client needs to send `ping`/`pong` message. Flint Request Service is based on HTTP stateless connection, so DIAL client needs to send `GET` request to Flint Server regularly (maybe 1-5 seconds) and fill Authorization field in HTTP request header, the value can be acquired from the return result of Launch Application `POST` request.
 
 ## Startup Application
-
-* request
+* HTTP `POST` request
 Please refer to References [1](Section 6.2)
 	response
 Please refer to References [1](Section 6.2)
