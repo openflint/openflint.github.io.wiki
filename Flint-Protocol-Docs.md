@@ -1,21 +1,23 @@
 # Overview
-## Flint Service Discovery
-Flint Service supports SSDP protocol which is defined in DIAL protocol, and also implements mDNS discovery protocol.
+Flint Service includes Discovery Service, Rest Service and WebSocket Service. DIAL protocol is implemented in Flint to provide the 2nd screen application also called sender application to discover and launch the 1st screen application also called receiver application. The sender application is playing the role of DIAL client, and the Discovery Service and Rest Service are playing the role of DIAL server.
+
+## Flint Discovery Service
+Flint Discovery Service supports SSDP protocol which is defined in DIAL protocol, and also implements mDNS discovery protocol.
 * SSDP: Details for SSDP please refer to Reference [1] Section 5.
-* mDNS: mDNS will respond to the request with search name as **openflint** and return the URL address and port of DIAL Server. Details for mDNS please refer to Reference [2].
+* mDNS: mDNS will respond to the request with search name as `openflint` and return the URL address and port of DIAL Server. Details for mDNS please refer to Reference [2].
 
 # Flint Rest Service
-Flint Service supports query, launch and stop interfaces defined in DIAL and provides more and flexible interfaces for the DIAL based application via additional extensions.
+Flint Rest Service provide interfaces for a sender application to query, launch and stop a receiver application, which is defined in DIAL protocol spec, and Flint Rest Service provides more and flexible extension interfaces atop the standard DIAL based sender application and receiver application.
 
 ## API
-* `/apps/<appid>`: DIAL protocol standard interface; requested by DIAL client
-* `/apps/~<appid>`: Extension interface based on DIAL protocol; requested by DIAL client
-* `/system/control`: System control interface, currently only support volume control; requested by DIAL client
-* `/apps/<appid>/dial_data`: Receive 1st screen application’s data interface; requested by 1st screen application
-* `/receiver/~<appid>`: Extension interface based on DIAL protocol; requested by 1st screen application
+* `/apps/<appid>`: Standard DIAL HTTP interface; requested by the sender application
+* `/apps/<appid>/dial_data`: Standard DIAL HTTP Interface for receiver application to send additional data to DIAL server; requested by receiver application
+* `/apps/~<appid>`: Extension HTTP interface; requested by the sender application
+* `/system/control`: Extension HTTP interface for system control, currently only support volume control; requested the sender application
+* `/receiver/~<appid>`: Extension WebSocket interface for receiver application to establish Message Channel to sender application ; requested by receiver application
 
-> Flint Rest Service will check `appid` from URL and apply different treatment.
-- `~<appid>`: Follow the extension of DIAL protocol in Flint Rest Service, all extension related descriptions in following paragraphs are only target to `~<appid>` applications.
+> Flint Rest Service will check `appid` from URL and apply different treatment:
+- `~<appid>`: Follow the extension of DIAL protocol in Flint Rest Service, all **extension** related descriptions in following paragraphs are only target to `~<appid>` applications.
 - `<appid>`: Follow the standard DIAL protocol and register application configuration information to Flint Rest Service.
 
 ## Get Application Status
@@ -25,19 +27,19 @@ Flint Service supports query, launch and stop interfaces defined in DIAL and pro
     * Details for this part please refer to References [1] Section 6.1
 * Extension
     * Currently Flint not support application in `installable` status
-    * Flint add a `starting` status. If HTTP status code return is 200, it means that application is in `starting` phase. Should continue to poll some time (such as: 10 seconds) and wait for the application to start up. Should consider an application start up failed if the status has not been changed to `running` status after polling.
-    * If DIAL client wants to keep the connection with Flint server after application start up, DIAL client needs to send `ping`/`pong` message. Flint Request Service is based on HTTP stateless connection, so DIAL client needs to send `GET` request to Flint Server regularly (maybe 1-5 seconds) and fill Authorization field in HTTP request header, the value can be acquired from the return result of Launch Application `POST` request.
+    * Flint add a `starting` status. If HTTP status code return is 200, it means that application is in `starting` phase. Should continue to poll some time (such as: 10 seconds) and wait for the application to launch. Should consider an application launch failed if the status has not been changed to `running` status after polling.
+    * If DIAL client wants to keep the connection with Flint server after application launched, DIAL client needs to send `ping`/`pong` message. Flint Request Service is based on HTTP stateless connection, so DIAL client needs to send `GET` request to Flint Server regularly (maybe 1-5 seconds) and fill Authorization field in HTTP request header, the value can be acquired from the return result of Launch Application `POST` request.
 
-## Startup Application
+## Launching Application
 * HTTP `POST` request
-Please refer to References [1](Section 6.2)
-	response
-Please refer to References [1](Section 6.2)
-	extension
-	POST request will send 3 different commands: launch, relaunch and join.
-	launch: The application can be started up with this command when the application state is stopped and message body need contain the corresponding information of the application to be started.
-	relaunch: The application can be stopped and restarted via with this command when the application state is running or starting and message body need contain the corresponding information of the application to be started. The application relaunch result depends on whether the implementation and configuration of each application support to restart. 
-	join: When application state is running or starting, application will send join command let DIAL client to add itself to the session management of Fling Rest Service and will do nothing if the application has already been started.
+    * Details for this part please refer to References [1] Section 6.2
+* HTTP response
+    * Details for this part please refer to References [1] Section 6.2
+* Extension
+    * POST request will send 3 different commands: launch, relaunch and join.
+        * `launch`: The application can be launched with this command when DIAL the sen application state is `stopped` and message body need contain the corresponding information of the application to be launched.
+        * `relaunch`: The application can be stopped and relaunched via with this command when the application state is `running` or `starting` and message body need contain the corresponding information of the application to be launched. The result of application relaunch depends on whether the implementation and configuration of each application support to relaunch. 
+        * `join`: When application state is `running` or `starting`, application will send `join` command let DIAL client to add itself to the session management of Fling Rest Service and will do nothing if the application has already been started.
 	Response will return some information related to session management.
 	token: Fling server creates a session for the DIAL client who send request, and other request sent by this DIAL client need contain the token. In order to guarantee the token is always valid, DIAL client need send GET request with the token to Fling Server regularly.
 	interval:  It defines the interval between the GET request sent from DIAL client, unit is millisecond.
