@@ -30,7 +30,7 @@ Flint Rest Service provide interfaces for a sender application to query, launch 
 * Extension
     * Currently Flint Reset service not support receiver application in `installable` status
     * Flint adds a `starting` status. If HTTP status code return is 200, it means that the receiver application is in `starting` phase, then sender application should repeat a query cycle (cycle time is 10 seconds) and wait for the receiver application to launch. Sender application should judge that receiver application launch failed if the status has not been changed to `running` status after several cycles.
-    * If sender application wants to keep the connection with Rest Service after application launched, sender application needs to send `ping`/`pong` message. Because Flint Rest Service is based on HTTP stateless connection, sender application needs to send `GET` request to Flint service regularly (1-5 seconds) and fill Authorization field in HTTP request header, the value should be acquired from the response of launching receiver application `POST` request described in next section.
+    * If sender application wants to keep the connection with Rest Service after application launched, sender application needs to send `ping`/`pong` message. Because Flint Rest Service is based on HTTP stateless connection, sender application needs to send `GET` request to Flint service regularly (1-5 seconds) and fill Authorization field in HTTP request header, the value should be acquired from the Rest Service response to the HTTP 'POST' request of launching receiver application described in next section.
 
 ## Launching Receiver Application
 * HTTP `POST` request
@@ -40,7 +40,7 @@ Flint Rest Service provide interfaces for a sender application to query, launch 
     * Details for this part please refer to References [1] Section 6.2
 * Extension
     * POST request will send 3 different commands: launch, relaunch and join.
-        * `launch`: The application can be launched with this command when DIAL the sen application state is `stopped` and message body need contain the corresponding information of the application to be launched.
+        * `launch`: The receiver application can be launched with this command, if sender gets receiver application status is `stopped`, and the `POST` message body should contain the information about the receiver application to be launched
         * `relaunch`: The application can be stopped and relaunched via with this command when the application state is `running` or `starting` and message body need contain the corresponding information of the application to be launched. The result of application relaunch depends on whether the implementation and configuration of each application support to relaunch. 
         * `join`: When application state is `running` or `starting`, application will send `join` command let DIAL client to add itself to the session management of Fling Rest Service and will do nothing if the application has already been started.
 	Response will return some information related to session management.
