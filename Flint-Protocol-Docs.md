@@ -20,13 +20,15 @@ Flint Rest Service provide interfaces for a sender application to query, launch 
 - `~<appid>`: Follow the extension of DIAL protocol in Flint Rest Service, all **extension** related descriptions in following paragraphs are only target to `~<appid>` applications.
 - `<appid>`: Follow the standard DIAL protocol and register application configuration information to Flint Rest Service.
 
-## Get Application Status
+## Get Receiver Application Status
 * HTTP `GET` Request
+    * Sender application sends `GET` request to `/apps/<appid>` or `/apps/~<appid>`
     * Details for this part please refer to References [1] Section 6.1
 * HTTP Response
+    * Rest Service sends response to sender application for the status of receiver application
     * Details for this part please refer to References [1] Section 6.1
 * Extension
-    * Currently Flint Reset service not support application in `installable` status
+    * Currently Flint Reset service not support receiver application in `installable` status
     * Flint adds a `starting` status. If HTTP status code return is 200, it means that the receiver application is in `starting` phase. Should continue to poll some time (such as: 10 seconds) and wait for the receiver application to launch. Should consider that receiver application launch failed if the status has not been changed to `running` status after polling.
     * If DIAL client wants to keep the connection with Flint server after application launched, DIAL client needs to send `ping`/`pong` message. Flint Request Service is based on HTTP stateless connection, so DIAL client needs to send `GET` request to Flint Server regularly (maybe 1-5 seconds) and fill Authorization field in HTTP request header, the value can be acquired from the return result of Launch Application `POST` request.
 
