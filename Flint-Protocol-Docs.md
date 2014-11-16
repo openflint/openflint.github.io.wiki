@@ -40,10 +40,10 @@ Flint Rest Service provide interfaces for a sender application to query, launch 
     * Details for this part please refer to References [1] Section 6.2
 * Extension
     * POST request will send 3 different commands: launch, relaunch and join.
-        * `launch`: The receiver application can be launched with this command, if sender gets receiver application status is `stopped`, and the `POST` message body should contain the information about the receiver application to be launched
-        * `relaunch`: The application can be stopped and relaunched via with this command when the application state is `running` or `starting` and message body need contain the corresponding information of the application to be launched. The result of application relaunch depends on whether the implementation and configuration of each application support to relaunch. 
-        * `join`: When application state is `running` or `starting`, application will send `join` command let DIAL client to add itself to the session management of Fling Rest Service and will do nothing if the application has already been started.
-	Response will return some information related to session management.
+        * `launch`: If the receiver application status is `stopped`, the receiver application can be launched with this command, and the `POST` message body should contain the information about the receiver application to be launched
+        * `relaunch`: If the receiver application status is `running` or `starting`, the receiver application can be stopped and then relaunched with this command, and message body should contain the information of the receiver application to be launched. The result of application relaunch depends on whether the implementation and configuration of each application support to relaunch. 
+        * `join`: If the receiver application status is `running` or `starting`, the sender application will send `join` command to add itself to the session management of Rest Service, and will affect the running or starting receiver application.
+        * Response will return some information related to session management.
 	token: Fling server creates a session for the DIAL client who send request, and other request sent by this DIAL client need contain the token. In order to guarantee the token is always valid, DIAL client need send GET request with the token to Fling Server regularly.
 	interval:  It defines the interval between the GET request sent from DIAL client, unit is millisecond.
 	Please refer to [Annex B] for message format definition.
