@@ -7,7 +7,7 @@ Flint Discovery Service supports SSDP protocol which is defined in DIAL protocol
 * mDNS: mDNS will respond to the request with search name as `openflint` and return the URL address and port of DIAL Server. Details for mDNS please refer to Reference [2].
 
 # Flint Rest Service
-Flint Rest Service provide interfaces for a sender application to query, launch and stop a receiver application, which is defined in DIAL protocol spec, and Flint Rest Service provides more and flexible extension interfaces atop the standard DIAL based sender application and receiver application.
+Flint Rest Service provide interfaces for a sender application to query, launch and stop a receiver application, which is defined in DIAL protocol spec, and Flint Rest Service provides more and flexible extension interfaces atop the standard DIAL protocol for sender application and receiver application.
 
 ## API
 * `/apps/<appid>`: Standard DIAL HTTP interface; requested by the sender application
@@ -29,11 +29,12 @@ Flint Rest Service provide interfaces for a sender application to query, launch 
     * Details for this part please refer to References [1] Section 6.1
 * Extension
     * Currently Flint Reset service not support receiver application in `installable` status
-    * Flint adds a `starting` status. If HTTP status code return is 200, it means that the receiver application is in `starting` phase. Should continue to poll some time (such as: 10 seconds) and wait for the receiver application to launch. Should consider that receiver application launch failed if the status has not been changed to `running` status after polling.
-    * If DIAL client wants to keep the connection with Flint server after application launched, DIAL client needs to send `ping`/`pong` message. Flint Request Service is based on HTTP stateless connection, so DIAL client needs to send `GET` request to Flint Server regularly (maybe 1-5 seconds) and fill Authorization field in HTTP request header, the value can be acquired from the return result of Launch Application `POST` request.
+    * Flint adds a `starting` status. If HTTP status code return is 200, it means that the receiver application is in `starting` phase, then sender application should repeat a query cycle (cycle time is 10 seconds) and wait for the receiver application to launch. Sender application should judge that receiver application launch failed if the status has not been changed to `running` status after several cycles.
+    * If sender application wants to keep the connection with Rest Service after application launched, sender application needs to send `ping`/`pong` message. Because Flint Rest Service is based on HTTP stateless connection, sender application needs to send `GET` request to Flint service regularly (1-5 seconds) and fill Authorization field in HTTP request header, the value should be acquired from the response of launching receiver application `POST` request described in next section.
 
-## Launching Application
+## Launching Receiver Application
 * HTTP `POST` request
+    * Sender application sends `POST` request to Rest Service to launch receiver application
     * Details for this part please refer to References [1] Section 6.2
 * HTTP response
     * Details for this part please refer to References [1] Section 6.2
