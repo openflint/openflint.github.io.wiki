@@ -1,9 +1,10 @@
 * [Flint](Home)
     * [Developer's Guide](Developer Guide for Flint)
-        * HTML5 App
-        * Android App
-        * iOS App
-        * Receiver App
+        * [Sender Apps](Sender App Development)
+            * [Web Sender](Web Sender App Development)
+            * [Android Sender](Android Sender App Development)
+            * [iOS Sender](iOS Sender App Development)
+        * [Receiver Apps](Receiver Apps Development)
     * [API Libraries](API Libraries)
         * [Download API Libraries](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#download-api-libraries)
         * [API Reference](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#api-reference)
