@@ -9,6 +9,16 @@ Download the MatchStcik iOS Sender API library. See the MatchStcik iOS API Refer
 
 Xcode setup
 In your Xcode project, set the Other Linker Flags to -ObjC .
-![Flint SDK Chart](https://github.com/openflint/openflint.github.io/blob/master/assets/images/flint-iOS-sdk(OtherLinkerFlags-ObjC).png)
+
+![OtherLinkerFlags-ObjC](https://github.com/openflint/openflint.github.io/blob/master/assets/images/flint-iOS-sdk(OtherLinkerFlags-ObjC).png)
 
 In your Xcode project, add the following framework libraries:
+
+![framework libraries](https://github.com/openflint/openflint.github.io/blob/master/assets/images/flint-iOS-sdk(framework%26libraries).png)
+
+* MatchStick framework
+* MediaAccessibility.framework (for iOS 6 and later)
+* CoreText.framework (for iOS 6 and later)
+* libicucore.dylib (for iOS 6 and later)
+* CFNetwork.framework (for iOS 6 and later)
+
