@@ -34,10 +34,8 @@ http://localhost:9431/apps/~HelloWorld
     * [Flint Player](https://github.com/openflint/flint-player) is the receiver app for the Web Media Player sender app
 * [Face Mask Game HTML5](https://github.com/openflint/web-face-mask-game-demo)
     * Run (http://openflint.github.io/web-face-mask-game-demo/sender.html) in Firefox or Chrome browser
-* [Screen Sharing](https://github.com/openflint/screen-sharing-sample): Ongoing
-    * Install the [Matchstick Assistant Addon]() in Firefox browser
-    * Or Install the [Matchstick Assistant Plugin]() in Chrome browser
-    * Run (https://openflint.github.io/screen-sharing-sample/index.html) in Firefox or Chrome browser
+* [Screen Sharing](https://github.com/openflint/screen-sharing-sample)
+    * 
 * [Dice Game Android](https://github.com/openflint/dice-game-demo)
     * Download [Dice Game APK](http://openflint.github.io/dice-game-demo/dice-game-demo.apk) and install to your Android phone or tablet
 * [Simple Player Android](https://github.com/openflint/simple-player-demo)
