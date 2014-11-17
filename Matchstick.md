@@ -1,5 +1,5 @@
 ## [Matchstick](http://matchstick.tv)
-Matchstick is the first reference product using [Flint](/openflint/openflint.github.io/wiki) technology, and also the product is the world's first open software and hardware HDMI streaming stick based on [Firefox OS](https://www.mozilla.org/en-US/firefox/os/). Flint using Firefox OS as its first supported OS is because of the great HTML5 web app support on Firefox OS.
+Matchstick is the first reference product using [Flint](/openflint/openflint.github.io/wiki) technology, and also the product is the world's first open software and hardware HDMI streaming stick based on [Firefox OS](https://www.mozilla.org/en-US/firefox/os/). With the support of Flint SDK and Firefox OS, you can build up a lot of cool apps on different platforms. 
 ### Matchstick Architecture
 ![Matchstick Architecture Chart](http://openflint.github.io/assets/images/matchstick-arch.png)  
 * Matchstick provides settings apps on multiple platforms for [user setup](http://matchstick.tv/setup). The Config Daemon running in the dongle to serve the setting requests and forward it to the Home Screen to perform real settings.
