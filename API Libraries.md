@@ -2,7 +2,10 @@
 Here you can download the APIs that will enable your application to fling content to a large display connected to a flint receiver device. Flint provides developers both sender SDK and receiver SDK. Sender SDK will be provided on multiple platforms including HTML5, Android, iOS etc., and Receiver SDK is provided on Firefox OS in JavaScript. 
 
 ## Sender API libraries
-* Web Sender API: It is still ongoing, but developers can review the project (https://github.com/openflint/flint-web-sender-sdk).
+* Web Sender API: [Preview Project](https://github.com/openflint/flint-web-sender-sdk) is ongoing, and device discovery is not ready on Web Browser or Firefox OS. We are planing to provide Web Sender SDK based on NPAPI for Web Browser, and since Firefox OS provides UDP Socket after B2G 2.1, we may provide JavaScript library for Firefox OS in short time. Now if you want to try the preview version, please include it in your web app:
+```html
+<script src="//openflint.github.io/flint-web-sender-sdk/sender.js"></script>
+``` 
 * Android Sender API
     * Git Clone the [Flint Android Sender SDK project](https://github.com/openflint/flint-android-sender-sdk)
     * Add the **flint-android-sender-sdk**, **v7-appcompat** and **v7-mediarouter** library to your project. For setup instructions, read [Android Support Library Setup](http://developer.android.com/tools/support-library/setup.html) and be sure you follow the section about [Adding libraries with resources](http://developer.android.com/tools/support-library/setup.html#libs-with-res).
