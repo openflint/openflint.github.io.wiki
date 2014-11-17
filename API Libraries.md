@@ -79,4 +79,4 @@ The receiver app is an web application running on the receiver device. The API i
 * iOS Fling Video Sample: A full function video player sample app
     * Author: [tannyowen](https://github.com/tannyowen)
     * Run: Download source code and build with [iOS sender SDK](http://openflint.github.io/flint-ios-sender-sdk/Matchstick.framework.zip) to run in iOS simulator
-    * Project: (http://openflint.github.io/fling_videos_sender_android)
+    * Project: (http://openflint.github.io/fling_videos_sender_ios)
