@@ -4,7 +4,7 @@
 
 Here's what you need to build a Matchstick Flint app.
 * A Sender App: written for the Web HTML5, Android or iOS platform which uses respective API:
-    * Web Sender App: Using web sender API to enable a web app to fling contents to receiver device
+    * Web Sender App: Using Web sender API to enable a web app to fling contents to receiver device
     * Android Sender App: Using Android sender API to enable an Android app to fling contents to receiver device
     * iOS Sender App: Using iOS sender API to enable an iOS app to fling contents to receiver device
 * A Receiver App: using receiver JavaScript API to handle the communication messages from the sender app
