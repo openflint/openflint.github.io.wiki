@@ -2,7 +2,7 @@ This overview shows how to build MatchStick sender applications for iOS using th
 In this document, sender application refers to an iOS app running on a mobile device (the sender device), and receiver application refers to the receiver application running on the Fling device.
 
 # Setup
-The MatchStcik SDK supports iOS version 7 and later
+The MatchStcik SDK supports iOS version 6 and later
 
 ## Download Library
 Download the MatchStcik iOS Sender API library. See the MatchStcik iOS API Reference for descriptions of all classes and methods.
