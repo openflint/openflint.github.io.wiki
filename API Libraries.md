@@ -26,7 +26,7 @@ Here you can download the APIs that will enable your application to fling conten
 # API Reference
 The reference provides API documentation for two types of applications:
 * A sender application that manages the user interaction with the content.
-* A receiver application that runs in the devices with Fling Daemon builtin.
+* A receiver application that runs in the devices with Flint Service.
 
 ## Sender App API Reference
 For sender apps, Flint supports development for the Android, iOS and HTML5 with the following documentation.
