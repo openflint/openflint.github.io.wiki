@@ -35,7 +35,7 @@ http://localhost:9431/apps/~HelloWorld
 * [Face Mask Game HTML5](https://github.com/openflint/web-face-mask-game-demo)
     * Run (http://openflint.github.io/web-face-mask-game-demo/sender.html) in Firefox or Chrome browser
 * [Screen Sharing](https://github.com/openflint/screen-sharing-sample)
-    * Now only available on Mac OS
+    * Using WebRCT to do media mirroring, now only available on Mac OS
     * Support Firefox Browser and Chrome Browser to mirror screen or webcam to Matchstick dongle 
 * [Dice Game Android](https://github.com/openflint/dice-game-demo)
     * Download [Dice Game APK](http://openflint.github.io/dice-game-demo/dice-game-demo.apk) and install to your Android phone or tablet
