@@ -42,41 +42,41 @@ The receiver app is an web application running on the receiver device. The API i
 ***
 
 # Sample apps
-* Web Audio Visualizer: To play selected audio on the Matchstick dongle with graphic visualizer
+* **Web Audio Visualizer**: To play selected audio on the Matchstick dongle with graphic visualizer
     * Author: [xianfengwang](https://github.com/xianfengwang)
     * Run: (http://openflint.github.io/audio-visualizer-sample/sender_app/index.html)
     * Project: (https://github.com/openflint/audio-visualizer-sample)
     * Sender app can work on Firefox and Chrome browsers, but need to input the receiver device IP address.
-* Web Face Mask Game: To show how face detection working with Matchstick
+* **Web Face Mask Game**: To show how face detection working with Matchstick
     * Author: [tianye](https://github.com/tianye)
     * Run: (http://openflint.github.io/web-face-mask-game-demo/sender.html)
     * Project: (https://github.com/openflint/web-face-mask-game-demo)
     * Sender app can work on Firefox and Chrome browsers, but need to input the receiver device IP address.
-* Web Screen and webcam mirroring: To mirror your laptop screen or webcam to the Matchstick dongle
+* **Web Screen and Webcam Mirroring**: To mirror your laptop screen or webcam to the Matchstick dongle
     * Author: [jianglu](https://github.com/jianglu)
     * Run:
         * Camera: (https://openflint.github.io/screen-sharing-sample/camera.html)
         * Screen: (https://openflint.github.io/screen-sharing-sample/index2.html)
     * Project: (https://github.com/openflint/screen-sharing-sample)
     * Sender app can work on Firefox and Chrome browser, Matchstick discovery in browser was implemented in this sample.
-* Web Media Player Sample: To playback the selected video on the Matchstick dongle
+* **Web Media Player Sample**: To playback the selected video on the Matchstick dongle
     * Author: [tianye](https://github.com/tianye)
     * Run: (http://openflint.github.io/web-media-player-sample/index.html)
     * Project: (https://github.com/openflint/web-media-player-sample)
     * Sender app can work on Firefox and Chrome browser, but need to input the receiver device IP address.
-* Android Dice Game Demo: Shaking your phone to roll the dice on the big screen
+* **Android Dice Game Demo**: Shaking your phone to roll the dice on the big screen
     * Author: [wangxianfeng](https://github.com/xianfengwang)
     * Run: Download and install (http://openflint.github.io/dice-game-demo/dice-game-demo.apk) on your Android phone
     * Project: (https://github.com/openflint/dice-game-demo)
-* Android Simple Play Demo: The simplest video player using Flint SDK
+* **Android Simple Play Demo**: The simplest video player using Flint SDK
     * Author: [weigesang](https://github.com/weigesang)
     * Run: Download and install (http://openflint.github.io/simple-player-demo/simple-player-demo.apk) on your Android phone
     * Project: (https://github.com/openflint/simple-player-demo)
-* Android Fling Video Sample: A full function video player sample app
+* **Android Fling Video Sample**: A full function video player sample app
     * Author: [weigesang](https://github.com/weigesang)
     * Run: Download and install (http://openflint.github.io/fling_videos_sender_android/fling_videos_sender_android.apk) on your Android phone
     * Project: (http://github.com/openflint/fling_videos_sender_android)
-* iOS Fling Video Sample: A full function video player sample app
+* **iOS Fling Video Sample**: A full function video player sample app
     * Author: [tannyowen](https://github.com/tannyowen)
     * Run: Download source code and build with [iOS sender SDK](http://openflint.github.io/flint-ios-sender-sdk/Matchstick.framework.zip) to run in iOS simulator
     * Project: (http://github.com/openflint/fling_videos_sender_ios)
