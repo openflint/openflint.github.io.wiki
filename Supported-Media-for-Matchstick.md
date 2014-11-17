@@ -23,7 +23,7 @@ Matchstick receiver applications support the following:
     * DASH ( WebM Only, other formats support on going. )
     * HTTP Live Streaming ( WebM Only，other formats support on going.)
 
-> Note: Support for DASH & HLS streaming protocols is currently in beta release.
+>   Note: Support for DASH & HLS streaming protocols is currently in beta release.
 
 * Video Codecs
     * H.264 High Profile Level 4.1, 4.2 and 5
