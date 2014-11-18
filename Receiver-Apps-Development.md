@@ -1,5 +1,3 @@
-# Overview
-
 # How to use receiver SDK
 
 ### how to use base receiver SDK
