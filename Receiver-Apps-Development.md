@@ -29,7 +29,7 @@ messageChannel.on("senderConnected", function (senderId) {
  * sender disconnected
  * senderId: sender identifier
  */
-messageChannel.on("senderDisonnected", function (senderId) {
+messageChannel.on("senderDisconnected", function (senderId) {
     //todo: code here
 });
 
@@ -68,7 +68,7 @@ messageBus.on("senderConnected", function (senderId) {
  * sender disconnected
  * senderId: sender identifier
  */
-messageBus.on("senderDisonnected", function (senderId) {
+messageBus.on("senderDisconnected", function (senderId) {
     //todo: code here
 });
 
