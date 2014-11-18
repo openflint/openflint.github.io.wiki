@@ -1,6 +1,5 @@
-# How to use receiver SDK
+### How to use receiver SDK
 
-### how to use base receiver SDK
 <pre><code>
 //instantiation
 var receiverManager = new ReceiverManager("your appid");
@@ -37,7 +36,6 @@ messageChannel.on("senderDisonnected", function (senderId) {
 //start event listener
 receiverManager.open();
 </code></pre> 
-
 
 ### how to use receiver SDK wrapper
 If the sender's platform is Android or iOS, please integrate the SDK wrapper in your application.
