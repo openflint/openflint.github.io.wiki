@@ -65,13 +65,14 @@ Flint Rest Service provides this interface to support sender application can do 
 ### Extension: Communication with receiver application
 
 Flint Service communicates with receiver application via WebSocket. Rest Service provides a WebSocket serve for receiver application to connect this WebSocket server as a client. Please refer to [Annex E] for the specified message format.
-    * `register`: After receiver application connects to the WebSocket server, it need send `register` message to Flint Service to indicate the receiver application launched successfully.
-    * `registerok`: After Flint Service gets `register` message, it will return `registerok` to notify receiver application that register is successful and return some information of Flint Service to the receiver application.
-    * `startHearbeat`: After register process is completed, Flint Service will notify the receiver application to start heart beat. Then Flint Service will send `ping` message to receiver application regularly and receiver application need send response `pong` message. If receiver application need monitor the heart beat status initiatively, it can send `ping` message to Flint Service and Flint Service will send `pong` message accordingly.
-    * `senderconnected`: After a sender application creates a session via `POST` request, Flint Service will send a `senderconnected` message to receiver application and transfer the sender application’s token together. Receiver application can manage the sender application session Id through this message.
-    * `senderdisconnected`: After sender application’s session is disconnected, Flint service will send a `senderdisconnected` message to receiver application and transfer the sender application’s token together. Receiver application can manage the sender application session Id through this message.
-    * `additionaldata`: 
-    * `unregister`: When receiver application can send `unregister` message to disconnect the WebSocket connection.
+
+* `register`: After receiver application connects to the WebSocket server, it need send `register` message to Flint Service to indicate the receiver application launched successfully.
+* `registerok`: After Flint Service gets `register` message, it will return `registerok` to notify receiver application that register is successful and return some information of Flint Service to the receiver application.
+* `startHearbeat`: After register process is completed, Flint Service will notify the receiver application to start heart beat. Then Flint Service will send `ping` message to receiver application regularly and receiver application need send response `pong` message. If receiver application need monitor the heart beat status initiatively, it can send `ping` message to Flint Service and Flint Service will send `pong` message accordingly.
+* `senderconnected`: After a sender application creates a session via `POST` request, Flint Service will send a `senderconnected` message to receiver application and transfer the sender application’s token together. Receiver application can manage the sender application session Id through this message.
+* `senderdisconnected`: After sender application’s session is disconnected, Flint service will send a `senderdisconnected` message to receiver application and transfer the sender application’s token together. Receiver application can manage the sender application session Id through this message.
+* `additionaldata`: 
+* `unregister`: When receiver application can send `unregister` message to disconnect the WebSocket connection.
 
 ======
 
@@ -87,8 +88,8 @@ Flint Service provides WebSocket Server as internal communication facility to se
 
 ## Reference
 1. DIAL: (http://www.dial-multiscreen.org/dial-protocol-specification/DIAL-2ndScreenProtocol-1.7.pdf)  
-1. MDNS: (http://www.multicastdns.org)  
-1. DIAL Registry: (http://www.dial-multiscreen.org/dial-registry/namespace-database)
+2. MDNS: (http://www.multicastdns.org)  
+3. DIAL Registry: (http://www.dial-multiscreen.org/dial-registry/namespace-database)
 
 ## Annex
 ### **A. appid**
