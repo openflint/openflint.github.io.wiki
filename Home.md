@@ -40,7 +40,7 @@ http://localhost:9431/apps/~HelloWorld
     * Install: Follow (https://github.com/openflint/screen-sharing-sample/blob/gh-pages/README.md) to install
     * Run:
         * Camera: (https://openflint.github.io/screen-sharing-sample/camera.html)
-        * Screen: (https://openflint.github.io/screen-sharing-sample/index2.html)
+        * Screen: (https://openflint.github.io/screen-sharing-sample/index.html)
 * [FlintXBMC](https://github.com/wudongyang/flintxbmc)
     * FlintXBMC is base on XBMC ( Now named Kodi ). It integrates the Flint SDK, so you can enjoy videos on your TV by any device which has Flint protocol inside, such as Matchstick. 
     * Right now, only Android is supported.
