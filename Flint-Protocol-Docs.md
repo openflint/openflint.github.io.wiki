@@ -110,9 +110,9 @@ Content-Type: application/json
     }
 }
 ```
-
 * response
     * If Receiver app launched by request, will send: 
+
 ```
     201 CREATE
     Content-Type: application/json
@@ -122,7 +122,9 @@ Content-Type: application/json
         "interval":3 #ping/pong interval
     }
 ```
+
     * If receiver app already running, will send:
+
 ```
     200 OK
 
@@ -135,6 +137,7 @@ Content-Type: application/json
 
 ### **C. Stop Receiver Application**
 * request
+
 ```
     DELETE http://ip:port/apps/~appid
     Authorization: EE2287DB-D10D-FECD-667B-8342AD095C33
@@ -145,24 +148,30 @@ Content-Type: application/json
     Authorization: EE2287DB-D10D-FECD-667B-8342AD095C33
     </code></pre>
 ```
+
 * response
     * If successful, response:
+
 ```
     200 OK
 ```
 
     * If failed
         * If reason is token out of date, response:
+
 ```
         400 Bad Request
 ```
+
         * If reason is appid invalid, response:
+
 ```
         404 Not Found
 ```
 
 ### **D. system control**
 * request
+
 ```
     POST http://ip:port/system/control
     Content-Type: application/json
@@ -175,6 +184,7 @@ Content-Type: application/json
 ```
 
 * response
+
 ```
     200 OK
     Content-Type: application/json
@@ -192,20 +202,25 @@ Content-Type: application/json
 * WebSocket URL: **`ws://127.0.0.1:9431/receiver/~<appid>`**
 
 * `register`：Receiver -> Flint service
+
 ```
     {
         "type":"register",
         "appid":"~appid"
     }
 ```
+
 * `unregister`: Receiver -> Flint Service
+
 ```
     {
         "type":"unregister",
         "appid":"~appid"
     }
 ```
+
 * `additionaldata`：Receiver -> Flint Service
+
 ```
     {
         "type":"additionaldata",
@@ -215,7 +230,9 @@ Content-Type: application/json
         }
     }
 ```
+
 * `startHeartbeat`：Flint Service -> Receiver
+
 ```
     {
         "type":"startHeartbeat",
@@ -223,7 +240,9 @@ Content-Type: application/json
         "interval":3*1000 # ping/pong interval
     }
 ```
+
 * `senderconnected`：Flit Service -> Receiver
+
 ```
     {
         "type":"senderconnected",
@@ -231,7 +250,9 @@ Content-Type: application/json
         "token":"EE2287DB-D10D-FECD-667B-8342AD095C33"
     }
 ```
+
 * `senderdisconnected`：Flint Service -> Receiver
+
 ```
     {
         "type":"senderdisconnected",
@@ -239,7 +260,9 @@ Content-Type: application/json
         "token":"EE2287DB-D10D-FECD-667B-8342AD095C33"
     }
 ```
+
 * `ping/pong`：Flint Service <-> Receiver
+
 ```
     {
         "type":"heartbeat",
@@ -250,6 +273,7 @@ Content-Type: application/json
 
 #### **F. WebSocket Server API**
 * Receiver application create WebSocket message channel, URL: `ws://localhost:9439`
+
 ```
 var ws_A = new WebSocket("ws://127.0.0.1:9439/channels/" + channelNameA);
 ws_A.onmessage = function (event) {
@@ -274,10 +298,10 @@ ws_A.send(
 );
 
 var ws_B = new WebSocket("ws://127.0.0.1:9439/channels/" + channelNameB); # multiple message channel is allowed 
-
 ```
 
 * Receiver Application send addtionaldata to Flint Service
+
 ```
 ws.send(
     {
@@ -286,17 +310,23 @@ ws.send(
     }
 );
 ```
+
 * Flint Service send additionaldata to sender application
+
 ```
     &lt;additionaldata>
         &lt;channelNameA>ws://127.0.0.1:9439/channels/channelNameA&lt;/>
         &lt;channelNameB>ws://127.0.0.1:9439/channels/channelNameB&lt;/>
     &lt;/additionaldata>
 ```
+
 * Sender Connect to Message Channel
-    When sender application get the URL of Message Channel from additionaldata, should connect them with a unique token:
+
+When sender application get the URL of Message Channel from additionaldata, should connect them with a unique token:
+
 ```
 Receive URL: ws://127.0.0.1:9439/channels/channelName
 Connect URL: ws://127.0.0.1:9439/channels/channelName/senders/senderToken
 ```
-    After connected to `ws://127.0.0.1:9439/channels/channelName/senders/senderToken`, sender application is ready to send data to receiver.
+
+After connected to `ws://127.0.0.1:9439/channels/channelName/senders/senderToken`, sender application is ready to send data to receiver.
