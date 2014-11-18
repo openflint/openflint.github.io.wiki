@@ -41,6 +41,9 @@ http://localhost:9431/apps/~HelloWorld
     * Run:
         * Camera: (https://openflint.github.io/screen-sharing-sample/camera.html)
         * Screen: (https://openflint.github.io/screen-sharing-sample/index2.html)
+* [FlintXBMC](https://github.com/wudongyang/flintxbmc)
+    * FlintXBMC is base on XBMC ( Now named Kodi ). It integrates the Flint SDK, so you can enjoy videos on your TV by any device which has Flint protocol inside, such as Matchstick. 
+    * Right now, only Android is supported.
 * [Dice Game in Android](https://github.com/openflint/dice-game-demo)
     * Download [Dice Game APK](http://openflint.github.io/dice-game-demo/dice-game-demo.apk) and install to your Android phone or tablet
 * [Simple Player in Android](https://github.com/openflint/simple-player-demo)
