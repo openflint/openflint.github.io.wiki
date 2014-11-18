@@ -37,7 +37,7 @@ messageChannel.on("senderDisonnected", function (senderId) {
 receiverManager.open();
 </code></pre> 
 
-### how to use receiver SDK wrapper
+### How to use receiver SDK wrapper
 If the sender's platform is Android or iOS, please integrate the SDK wrapper in your application.
 <pre><code>
 //instantiation
