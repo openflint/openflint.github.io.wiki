@@ -1,2 +1,2 @@
 # Coming Soon!
-> We are planing to provide Web Sender SDK based on NPAPI, so current Web Sender SDK is for review!
+> Current [Web Sender SDK](https://github.com/openflint/flint-web-sender-sdk) is only for review!
