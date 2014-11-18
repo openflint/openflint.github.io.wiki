@@ -35,7 +35,7 @@ http://localhost:9431/apps/~HelloWorld
 * [Face Mask Game in HTML5](https://github.com/openflint/web-face-mask-game-demo)
     * Run (http://openflint.github.io/web-face-mask-game-demo/sender.html) in Firefox or Chrome browser
 * [Screen Sharing in HTML5](https://github.com/openflint/screen-sharing-sample)
-    * Using WebRCT to do media sharing, now only available on Mac OS
+    * Using WebRTC to do media sharing, now available on Mac OS
     * Support Firefox Browser and Chrome Browser to share screen or webcam to Matchstick dongle
     * Install: Follow (https://github.com/openflint/screen-sharing-sample/blob/gh-pages/README.md) to install
     * Run:
