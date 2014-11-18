@@ -42,7 +42,7 @@ receiverManager.open();
 
 
 ### how to use receiver SDK wrapper
-If the sender's platform is Android or iOS, please integrate the SDK wraaper in your application.
+If the sender's platform is Android or iOS, please integrate the SDK wrapper in your application.
 <pre><code>
 //instantiation
 var receiverManager = new ReceiverManagerWrapper("your appid");
