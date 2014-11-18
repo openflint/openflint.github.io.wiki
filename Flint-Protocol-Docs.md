@@ -325,4 +325,5 @@ ws.send(
     Connect URL: ws://127.0.0.1:9439/channels/channelName/senders/senderToken
 ```
 
-    After connected to `ws://127.0.0.1:9439/channels/channelName/senders/senderToken`, sender application is ready to send data to receiver.
+
+    Sender application should connect to the Connect URL to establish connection with Receiver application.
