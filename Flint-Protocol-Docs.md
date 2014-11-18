@@ -1,8 +1,6 @@
 ## Overview
 Flint Service includes Discovery Service, Rest Service and WebSocket Service. DIAL protocol is implemented in Flint to provide the 2nd screen application also called sender application to discover and launch the 1st screen application also called receiver application. The sender application is playing the role of DIAL client, and the Discovery Service and Rest Service are playing the role of DIAL server.
 
-![Flint Architecture Chart](http://openflint.github.io/assets/images/flint-protocol-overview.png)
-
 ## Flint Discovery Service
 Flint Discovery Service supports SSDP protocol which is defined in DIAL protocol, and also implements mDNS discovery protocol.
 * SSDP: Details for SSDP please refer to Reference [1] Section 5.
@@ -10,6 +8,8 @@ Flint Discovery Service supports SSDP protocol which is defined in DIAL protocol
 
 ## Flint Rest Service
 Flint Rest Service provide interfaces for a sender application to query, launch and stop a receiver application, which is defined in DIAL protocol spec, and Flint Rest Service provides more and flexible extension interfaces atop the standard DIAL protocol for sender application and receiver application.
+
+![Flint Architecture Chart](http://openflint.github.io/assets/images/flint-protocol-overview.png)
 
 ### API
 * `/apps/<appid>`: Standard DIAL HTTP interface; requested by the sender application
