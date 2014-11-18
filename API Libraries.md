@@ -60,7 +60,7 @@ The receiver app is an web application running on the receiver device. The API i
     * Install: Follow (https://github.com/openflint/screen-sharing-sample/blob/gh-pages/README.md) to install
     * Run:
         * Camera: (https://openflint.github.io/screen-sharing-sample/camera.html)
-        * Screen: (https://openflint.github.io/screen-sharing-sample/index2.html)
+        * Screen: (https://openflint.github.io/screen-sharing-sample/index.html)
     * Project: (https://github.com/openflint/screen-sharing-sample)
     * Sender app can work on Firefox and Chrome browser, Matchstick discovery in browser was implemented in this sample.
 * **Web Media Player Sample**: To playback the selected video on the Matchstick dongle
