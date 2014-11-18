@@ -111,90 +111,86 @@ Content-Type: application/json
     }
 }
 ```
+
 * response
-    * If Receiver app launched by request, will send: 
+```
+# If Receiver app launched by request, will send: 
+201 CREATE
+Content-Type: application/json
+
+{
+    "token":"EE2287DB-D10D-FECD-667B-8342AD095C33"
+    "interval":3 #ping/pong interval
+}
+```
 
 ```
-    201 CREATE
-    Content-Type: application/json
+# If receiver app already running, will send:
+200 OK
 
-    {
-        "token":"EE2287DB-D10D-FECD-667B-8342AD095C33"
-        "interval":3 #ping/pong interval
-    }
-```
-
-    * If receiver app already running, will send:
-
-```
-    200 OK
-
-    Content-Type: application/json
-    {
-        "token":"EE2287DB-D10D-FECD-667B-8342AD095C33"
-        "interval":3 #ping/pong interval
-    }
+Content-Type: application/json
+{
+    "token":"EE2287DB-D10D-FECD-667B-8342AD095C33"
+    "interval":3 #ping/pong interval
+}
 ```
 
 ### **C. Stop Receiver Application**
 * request
 
 ```
-    DELETE http://ip:port/apps/~appid
-    Authorization: EE2287DB-D10D-FECD-667B-8342AD095C33
+DELETE http://ip:port/apps/~appid
+Authorization: EE2287DB-D10D-FECD-667B-8342AD095C33
 ```
- 
+
+Or
+
 ```
-    DELETE http://ip:port/apps/~appid/{instance}
-    Authorization: EE2287DB-D10D-FECD-667B-8342AD095C33
+DELETE http://ip:port/apps/~appid/{instance}
+Authorization: EE2287DB-D10D-FECD-667B-8342AD095C33
 ```
 
 * response
-    * If successful, response:
 
 ```
-    200 OK
+#If successful, response:
+200 OK
 ```
 
-    * If failed
-        * If reason is token out of date, response:
-
 ```
-        400 Bad Request
-```
+# If failed, If reason is token out of date, response:
+400 Bad Request
 
-        * If reason is appid invalid, response:
-
-```
-        404 Not Found
+# If reason is appid invalid, response:
+404 Not Found
 ```
 
 ### **D. system control**
 * request
 
 ```
-    POST http://ip:port/system/control
-    Content-Type: application/json
+POST http://ip:port/system/control
+Content-Type: application/json
 
-    {
-        "type":"GET_VOLUME | SET_VOLUME | GET_MUTED | SET_MUTED",
-        "level": 0.5, # Available if if type is SET_VOLUME
-        "muted": false # Available if type is SET_MUTED
-    }
+{
+    "type":"GET_VOLUME | SET_VOLUME | GET_MUTED | SET_MUTED",
+    "level": 0.5, # Available if if type is SET_VOLUME
+    "muted": false # Available if type is SET_MUTED
+}
 ```
 
 * response
 
 ```
-    200 OK
-    Content-Type: application/json
+200 OK
+Content-Type: application/json
 
-    {
-        "success": true, # boolean
-        "type":"GET_VOLUME | SET_VOLUME | GET_MUTED | SET_MUTED",
-        "level": 0.5, #float, volume
-        "muted": false #boolean
-    }
+{
+    "success": true, # boolean
+     "type":"GET_VOLUME | SET_VOLUME | GET_MUTED | SET_MUTED",
+     "level": 0.5, #float, volume
+     "muted": false #boolean
+}
 ```
 
 #### **E. Receiver application register to Flint Service **
@@ -322,11 +318,11 @@ ws.send(
 
 * Sender Connect to Message Channel
 
-When sender application get the URL of Message Channel from additionaldata, should connect them with a unique token:
+    When sender application get the URL of Message Channel from additionaldata, should connect them with a unique token:
 
 ```
-Receive URL: ws://127.0.0.1:9439/channels/channelName
-Connect URL: ws://127.0.0.1:9439/channels/channelName/senders/senderToken
+    Receive URL: ws://127.0.0.1:9439/channels/channelName
+    Connect URL: ws://127.0.0.1:9439/channels/channelName/senders/senderToken
 ```
 
-After connected to `ws://127.0.0.1:9439/channels/channelName/senders/senderToken`, sender application is ready to send data to receiver.
+    After connected to `ws://127.0.0.1:9439/channels/channelName/senders/senderToken`, sender application is ready to send data to receiver.
