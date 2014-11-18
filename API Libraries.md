@@ -55,8 +55,9 @@ The receiver app is an web application running on the receiver device. The API i
     * Run: (http://openflint.github.io/web-face-mask-game-demo/sender.html)
     * Project: (https://github.com/openflint/web-face-mask-game-demo)
     * Sender app can work on Firefox and Chrome browsers, but need to input the receiver device IP address.
-* **Web Screen and Webcam Mirroring**: To mirror your laptop screen or webcam to the Matchstick dongle
+* **Web Screen and Webcam Sharing**: To share your laptop screen or webcam to the Matchstick dongle
     * Author: [jianglu](https://github.com/jianglu)
+    * Install: Follow (https://github.com/openflint/screen-sharing-sample/blob/gh-pages/README.md) to install
     * Run:
         * Camera: (https://openflint.github.io/screen-sharing-sample/camera.html)
         * Screen: (https://openflint.github.io/screen-sharing-sample/index2.html)
