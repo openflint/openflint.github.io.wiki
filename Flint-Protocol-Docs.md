@@ -318,12 +318,11 @@ ws.send(
 
 * Sender Connect to Message Channel
 
-    When sender application get the URL of Message Channel from additionaldata, should connect them with a unique token:
+When sender application get the URL of Message Channel from additionaldata, should connect them with a unique token:
 
 ```
     Receive URL: ws://127.0.0.1:9439/channels/channelName
     Connect URL: ws://127.0.0.1:9439/channels/channelName/senders/senderToken
 ```
 
-
-    Sender application should connect to the Connect URL to establish connection with Receiver application.
+Sender application should connect to the Connect URL to establish connection with Receiver application.
