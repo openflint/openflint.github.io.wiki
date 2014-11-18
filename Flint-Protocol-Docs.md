@@ -98,7 +98,8 @@ Flint Service provides WebSocket Server as internal communication facility to se
 
 ### **B. Launch Receiver Application**
 * request
-```http
+
+```
 POST http://192.168.1.1:9431/apps/~appid
 Content-Type: application/json
 {
@@ -146,7 +147,6 @@ Content-Type: application/json
 ```
     DELETE http://ip:port/apps/~appid/{instance}
     Authorization: EE2287DB-D10D-FECD-667B-8342AD095C33
-    </code></pre>
 ```
 
 * response
