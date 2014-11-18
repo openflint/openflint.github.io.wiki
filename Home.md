@@ -56,10 +56,10 @@ http://localhost:9431/apps/~HelloWorld
 ## To Develop Your Flint App
 * [Developer's Guide](Developer Guide for Flint)
     * Sender Apps
-        * Web Sender - Ongoing
-        * Android Sender - Ongoing
-        * iOS Sender - Ongoing
-    * Receiver Apps - Ongoing
+        * [Web Sender](Web Sender App Development) - Ongoing
+        * [Android Sender](Android Sender App Development) - Ongoing
+        * [iOS Sender](iOS Sender App Development) - Ongoing
+    * [Receiver Apps](Receiver Apps Development) - Ongoing
 * [API Libraries](API Libraries)
     * [Download API Libraries](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#download-api-libraries)
     * [API Reference](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#api-reference)
