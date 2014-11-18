@@ -38,7 +38,7 @@ http://localhost:9431/apps/~HelloWorld
     * Using WebRCT to do media mirroring, now only available on Mac OS
     * Support Firefox Browser and Chrome Browser to mirror screen or webcam to Matchstick dongle 
 * [Dice Game Android](https://github.com/openflint/dice-game-demo)
-    * Download [Dice Game APK](http://openflint.github.io/dice-game-demo/dice-game-demo.apk) and install to your Android phone or tablet
+    * Download [Dice Game in APK](http://openflint.github.io/dice-game-demo/dice-game-demo.apk) and install to your Android phone or tablet
 * [Simple Player in Android](https://github.com/openflint/simple-player-demo)
     * Download [Simple Player APK](http://openflint.github.io/simple-player-demo/simple-player-demo.apk) and install to your Android phone or tablet
 * [Fling Video in Android](https://github.com/openflint/fling_videos_sender_android)
