@@ -27,21 +27,21 @@ http://localhost:9431/apps/~HelloWorld
 * 3rd party can also use their preferred real time communication protocol  
 
 ## Sample Apps
-* [Audio Visualizer HTML5](https://github.com/openflint/audio-visualizer-sample)
+* [Audio Visualizer in HTML5](https://github.com/openflint/audio-visualizer-sample)
     * Run (http://openflint.github.io/audio-visualizer-sample/sender_app/index.html) in Firefox or Chrome browser
-* [Web Media Player HTML5](https://github.com/openflint/web-media-player-sample)
+* [Web Media Player in HTML5](https://github.com/openflint/web-media-player-sample)
     * Run (http://openflint.github.io/web-media-player-sample/index.html) in Firefox or Chrome browser
     * [Flint Player](https://github.com/openflint/flint-player) is the receiver app for the Web Media Player sender app
-* [Face Mask Game HTML5](https://github.com/openflint/web-face-mask-game-demo)
+* [Face Mask Game in HTML5](https://github.com/openflint/web-face-mask-game-demo)
     * Run (http://openflint.github.io/web-face-mask-game-demo/sender.html) in Firefox or Chrome browser
-* [Screen Sharing](https://github.com/openflint/screen-sharing-sample)
+* [Screen Sharing in HTML5](https://github.com/openflint/screen-sharing-sample)
     * Using WebRCT to do media mirroring, now only available on Mac OS
     * Support Firefox Browser and Chrome Browser to mirror screen or webcam to Matchstick dongle 
 * [Dice Game Android](https://github.com/openflint/dice-game-demo)
     * Download [Dice Game APK](http://openflint.github.io/dice-game-demo/dice-game-demo.apk) and install to your Android phone or tablet
-* [Simple Player Android](https://github.com/openflint/simple-player-demo)
+* [Simple Player in Android](https://github.com/openflint/simple-player-demo)
     * Download [Simple Player APK](http://openflint.github.io/simple-player-demo/simple-player-demo.apk) and install to your Android phone or tablet
-* [Fling Video Android](https://github.com/openflint/fling_videos_sender_android)
+* [Fling Video in Android](https://github.com/openflint/fling_videos_sender_android)
     * Download [Fling Video APK](http://openflint.github.io/fling_videos_sender_android/fling_videos_sender_android.apk) and install to your Android phone or tablet
 
 ## To Develop Your Flint App
