@@ -9,6 +9,9 @@ After cloning, cd into the B2G directory to config for the Matchstick and fetch 
 ```
 cd B2G-FlingOne
 BRANCH='matchstick' ./config.sh -d rk30sdk # matchstick based on jb, development on going
+
+# For some China developer, the default repo may be unavailable, please try
+BRANCH='matchstick' REPO_INIT_FLAGS='--repo-url=git://github.com/flingone/git-repo.git' ./config.sh -d rk30sdk
 ```
 And if you would like to build up pure Firefox OS without Matchstick's features on the dongle:
 ```
