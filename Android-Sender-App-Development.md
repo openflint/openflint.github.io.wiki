@@ -1,5 +1,5 @@
 This overview shows how to build MatchStick sender applications for Android using the MatchStick SDK.
-In this overview, sender application or MatchStick application refers to an app running on a mobile device (the sender device) and receiver application refers to an HTML5 application running on Fling dongle.
+In this overview, sender application or MatchStick application refers to an app running on a mobile device (the sender device) and receiver application refers to an HTML5 application running on Flint dongle.
 
 # Setup
 Since the libraries contribute resources, you cannot simply satisfy the dependencies by including their JAR files; instead you need to import them as library projects for your IDE.
@@ -11,7 +11,7 @@ Download MatchStick Android Sender API with git, it contains MatchStick API, And
 The following libraries are required as dependencies for your app:
 * android-support-v7-appcompat which can be found at < MatchStick SDK location>/lib_source/appcompat.
 * android-support-v7-mediarouter which can be found at < MatchStick SDK location>/lib_source/mediarouter (this has a dependency on android-support-v7-appcompat).
-* fling_sdk_android which can be found at < MatchStick SDK install location>.
+* flint_sdk_android which can be found at < MatchStick SDK install location>.
 
 # Development
 
@@ -35,21 +35,13 @@ Sender application need at least below 3 permissions to work with MatchStick rec
 ```
 
 ### service
-MatchStick sender application require 2 services defined in AndroidManifest.xml:
+MatchStick sender application require a service defined in AndroidManifest.xml:
 ```
 <service
-    android:name="tv.matchstick.fling.service.FlingDeviceService"
+    android:name="tv.matchstick.flint.service.FlintDeviceService"
     android:exported="false">
     <intent-filter>
         <action android:name="android.media.MediaRouteProviderService" />
-    </intent-filter>
-</service>
-<service
-    android:name="tv.matchstick.fling.service.FlingService"
-    android:exported="false">
-    <intent-filter>
-        <action android:name="tv.matchstick.fling.service.FLING" />
-        <category android:name="android.intent.category.DEFAULT" />  
     </intent-filter>
 </service>
 ```
@@ -72,25 +64,25 @@ For a comprehensive listing of all classes, methods and events in the MatchStick
 The following sections cover the details of the typical execution flow for a sender application; here is a high-level list of the steps:
 * Sender app starts MediaRouter device discovery: MediaRouter.addCallback
 * MediaRouter informs sender app of the route the user selected: MediaRouter.Callback.onRouteSelected
-* Sender app retrieves FlingDevice instance: FlingDevice.getFromBundle
-* Sender app creates a FlingManager: FlingManager.Builder
-* Sender app connects the FlingManager: FlingManager.connect
-* SDK confirms that FlingManager is connected: FlingManager.ConnectionCallbacks.onConnected
-* Sender app launches the receiver app: Fling.FlingApi.launchApplication
-* SDK confirms that the receiver app is connected: ResultCallback<Fling.ApplicationConnectionResult>
-* Sender app creates a communication channel: Fling.FlingApi.setMessageReceivedCallbacks
-* Sender sends a message to the receiver over the communication channel: Fling.FlingApi.sendMessage
+* Sender app retrieves FlintDevice instance: FlintDevice.getFromBundle
+* Sender app creates a FlintManager: FlintManager.Builder
+* Sender app connects the FlintManager: FlintManager.connect
+* SDK confirms that FlintManager is connected: FlintManager.ConnectionCallbacks.onConnected
+* Sender app launches the receiver app: Flint.FlintApi.launchApplication
+* SDK confirms that the receiver app is connected: ResultCallback<Flint.ApplicationConnectionResult>
+* Sender app creates a communication channel: Flint.FlintApi.setMessageReceivedCallbacks
+* Sender sends a message to the receiver over the communication channel: Flint.FlintApi.sendMessage
 
-## Adding the Fling Button
-Fling device discovery may be performed using the Android MediaRouter APIs in the Android Support Library, with compatibility back to Android 2.1.
+## Adding the Flint Button
+Flint device discovery may be performed using the Android MediaRouter APIs in the Android Support Library, with compatibility back to Android 2.1.
 For more information about the Android MediaRouter, see the MediaRouter Developer Guide.
-The MediaRouter framework provides a Fling button and a list selection dialog for selecting a route. The MediaRouter framework interfaces with the MatchStick SDK via a MediaRouteProvider implementation to perform the discovery on behalf of the application.
-There are three ways to support a Fling button:
+The MediaRouter framework provides a Flint button and a list selection dialog for selecting a route. The MediaRouter framework interfaces with the MatchStick SDK via a MediaRouteProvider implementation to perform the discovery on behalf of the application.
+There are three ways to support a Flint button:
 * Using the MediaRouter ActionBar provider: android.support.v7.app.MediaRouteActionProvider
-* Using the MediaRouter Fling button: android.support.v7.app.MediaRouteButton
+* Using the MediaRouter Flint button: android.support.v7.app.MediaRouteButton
 * Developing a custom UI with the MediaRouter API’s and MediaRouter.Callback
 
-This document describes the use of the MediaRouteActionProvider to add the Fling button to the ActionBar.
+This document describes the use of the MediaRouteActionProvider to add the Flint button to the ActionBar.
 The MediaRouter ActionBar provider needs to be added to the application’s menu hierarchy defined in XML:
 ```
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
@@ -120,12 +112,12 @@ protected void onCreate(Bundle savedInstanceState) {
 }
 ```
 We need set Application's ID first. The Id can be one of them:
-* Start with "~": which means this application will use some Fling internal specific features.
+* Start with "~": which means this application will use some Flint internal specific features.
 * Not start with "~": Standard DIAL application ID.
 ```
-Fling. setApplicationId ("YOUR_APPLICATION_ID");
+Flint.setApplicationId("YOUR_APPLICATION_ID");
 ```
-The MediaRouter needs to filter discovery for Fling devices that can launch the receiver application associated with the sender app. For that a MediaRouteSelector is created by calling MediaRouteSelector.Builder:
+The MediaRouter needs to filter discovery for Flint devices that can launch the receiver application associated with the sender app. For that a MediaRouteSelector is created by calling MediaRouteSelector.Builder:
 ```
 mMediaRouteSelector = new MediaRouteSelector.Builder()
   .addControlCategory(CastMediaControlIntent.categoryForCast("YOUR_APPLICATION_ID"))
@@ -144,15 +136,15 @@ public boolean onCreateOptionsMenu(Menu menu) {
     return true;
 }
 ```
-Now MediaRouter will use the selector to filter the devices that are displayed to the user when the Fling button in the ActionBar is pressed.
+Now MediaRouter will use the selector to filter the devices that are displayed to the user when the Flint button in the ActionBar is pressed.
 
 ## Handling device selection
-When the user selects a device from the Fling button device list, the application is informed of the selected device by extending MediaRouter.Callback:
+When the user selects a device from the Flint button device list, the application is informed of the selected device by extending MediaRouter.Callback:
 ```
 private class MyMediaRouterCallback extends MediaRouter.Callback {
     @Override
     public void onRouteSelected(MediaRouter router, RouteInfo info) {
-      mSelectedDevice = FlingDevice.getFromBundle(info.getExtras());
+      mSelectedDevice = FlintDevice.getFromBundle(info.getExtras());
       String routeId = info.getId();
       ...
     }
@@ -196,25 +188,24 @@ protected void onStop() {
 ```
 
 ## Launching the receiver
-Once the application knows which Fling device the user selected, the sender application can launch the receiver application on that device.
-The MatchStick SDK API’s are invoked using FlingManager. A FlingManager instance is created using the FlingManager.Builder and requires various callbacks that are discussed later in this document:
+Once the application knows which Flint device the user selected, the sender application can launch the receiver application on that device.
+The MatchStick SDK API’s are invoked using FlintManager. A FlintManager instance is created using the FlintManager.Builder and requires various callbacks that are discussed later in this document:
 ```
-Fling.FlingOptions.Builder apiOptionsBuilder = Fling.FlingOptions.builder(mSelectedDevice, mFlingListener);
+Flint.FlintOptions.Builder apiOptionsBuilder = Flint.FlintOptions.builder(mSelectedDevice, mFlintListener);
 
-mApiClient = new FlingManager.Builder(this)
-                        .addApi(Fling.API, apiOptionsBuilder.build())
+mApiClient = new FlintManager.Builder(this)
+                        .addApi(Flint.API, apiOptionsBuilder.build())
                         .addConnectionCallbacks(mConnectionCallbacks)
-                        .addOnConnectionFailedListener(mConnectionFailedListener)
                         .build();
 
 ```
-The application can then establish a connection using the FlingManager instance:
+The application can then establish a connection using the FlintManager instance:
 ```
 mApiClient.connect();
 ```
-The application needs to declare FlingManager.ConnectionCallbacks and FlingManager.OnConnectionFailedListener callbacks to be informed of the connection status. All of the callbacks run on the main UI thread. Once the connection is confirmed, the application can launch the application by specifying the url:
+The application needs to declare FlintManager.ConnectionCallbacks to be informed of the connection status. All of the callbacks run on the main UI thread. Once the connection is confirmed, the application can launch the application by specifying the url:
 ```
-private class ConnectionCallbacks implements FlingManager.ConnectionCallbacks {
+private class ConnectionCallbacks implements FlintManager.ConnectionCallbacks {
     @Override
     public void onConnected(Bundle connectionHint) {
         if (mWaitingForReconnect) {
@@ -222,9 +213,9 @@ private class ConnectionCallbacks implements FlingManager.ConnectionCallbacks {
             reconnectChannels();
         } else {
             try {
-                Fling. FlingApi.launchApplication(mApiClient, "YOUR_APPLICATION_URL", false).setResultCallback(new ResultCallback<Cast.ApplicationConnectionResult>() {
+                Flint. FlintApi.launchApplication(mApiClient, "YOUR_APPLICATION_URL", false).setResultCallback(new ResultCallback<Cast.ApplicationConnectionResult>() {
                     @Override
-                    public void onResult(Fling.ApplicationConnectionResult result) {
+                    public void onResult(Flint.ApplicationConnectionResult result) {
                         Status status = result.getStatus();
                         if (status.isSuccess()) {
                           ApplicationMetadata applicationMetadata = result.getApplicationMetadata();
@@ -246,31 +237,29 @@ private class ConnectionCallbacks implements FlingManager.ConnectionCallbacks {
     public void onConnectionSuspended(int cause) {
         mWaitingForReconnect = true;
     }
-}
 
-private class ConnectionFailedListener implements FlingManager.OnConnectionFailedListener {
     @Override
     public void onConnectionFailed(ConnectionResult result) {
         teardown();
     }
 }
 ```
-If FlingManager.ConnectionCallbacks.onConnectionSuspended is invoked when the client is temporarily in a disconnected state, your application needs to track the state, so that if FlingManager.ConnectionCallbacks.onConnected is subsequently invoked when the connection is established again, the application should be able to distinguish this from the initial connected state. It is important to re-create any channels when the connection is re-established.
+If FlintManager.ConnectionCallbacks.onConnectionSuspended is invoked when the client is temporarily in a disconnected state, your application needs to track the state, so that if FlintManager.ConnectionCallbacks.onConnected is subsequently invoked when the connection is established again, the application should be able to distinguish this from the initial connected state. It is important to re-create any channels when the connection is re-established.
 
-The Fling.Listener callbacks are used to inform the sender application about receiver application events:
+The Flint.Listener callbacks are used to inform the sender application about receiver application events:
 ```
-mFlingListener = new Fling.Listener() {
+mFlintListener = new Flint.Listener() {
     @Override
     public void onApplicationStatusChanged() {
         if (mApiClient != null) {
-          Log.d(TAG, "onApplicationStatusChanged: " + Fling.FlingApi.getApplicationStatus(mApiClient));
+          Log.d(TAG, "onApplicationStatusChanged: " + Flint.FlintApi.getApplicationStatus(mApiClient));
         }
     }
 
     @Override
     public void onVolumeChanged() {
         if (mApiClient != null) {
-        Log.d(TAG, "onVolumeChanged: " + Fling.FlingApi.getVolume(mApiClient));
+        Log.d(TAG, "onVolumeChanged: " + Flint.FlintApi.getVolume(mApiClient));
         }
     }
 
@@ -284,24 +273,24 @@ mFlingListener = new Fling.Listener() {
 ## Custom channel
 For the sender application to communicate with the receiver application, a custom channel needs to be created. The sender can use the custom channel to send String messages to the receiver. Each custom channel is defined by a unique namespace and must start with the prefix urn:flint:, for example, urn:flint:com.example.custom. It is possible to have multiple custom channels, each with a unique namespace.
 
-The custom channel is implemented with the Fling.MessageReceivedCallback interface:
+The custom channel is implemented with the Flint.MessageReceivedCallback interface:
 ```
-class HelloWorldChannel implements Fling.MessageReceivedCallback {
+class HelloWorldChannel implements Flint.MessageReceivedCallback {
     public String getNamespace() {
         return " urn:flint:com.example.custom";
     }
 
     @Override
-    public void onMessageReceived(FlingDevice flingDevice, String namespace, String message) {
+    public void onMessageReceived(FlintDevice flintDevice, String namespace, String message) {
         Log.d(TAG, "onMessageReceived: " + message);
     }
 }
 ```
-Once the sender application is connected to the receiver application, the custom channel can be created using Fling.FlingApi.setMessageReceivedCallbacks:
+Once the sender application is connected to the receiver application, the custom channel can be created using Flint.FlintApi.setMessageReceivedCallbacks:
 ```
-Fling.FlingApi.launchApplication(mApiClient, "YOUR_APPLICATION_URL", false).setResultCallback(new ResultCallback<Fling.ApplicationConnectionResult>() {
+Flint.FlintApi.launchApplication(mApiClient, "YOUR_APPLICATION_URL", false).setResultCallback(new ResultCallback<Flint.ApplicationConnectionResult>() {
     @Override
-    public void onResult(Fling.ApplicationConnectionResult result) {
+    public void onResult(Flint.ApplicationConnectionResult result) {
         Status status = result.getStatus();
         if (status.isSuccess()) {
             ApplicationMetadata applicationMetadata = result.getApplicationMetadata();
@@ -312,7 +301,7 @@ Fling.FlingApi.launchApplication(mApiClient, "YOUR_APPLICATION_URL", false).setR
 
             mHelloWorldChannel = new HelloWorldChannel();
             try {
-                Fling.FlingApi.setMessageReceivedCallbacks(mApiClient, mHelloWorldChannel.getNamespace(), mHelloWorldChannel);
+                Flint.FlintApi.setMessageReceivedCallbacks(mApiClient, mHelloWorldChannel.getNamespace(), mHelloWorldChannel);
             } catch (IOException e) {
                 Log.e(TAG, "Exception while creating channel", e);
             }
@@ -325,7 +314,7 @@ Once the custom channel is created, the sender can use that to send String messa
 private void sendMessage(String message) {
     if (mApiClient != null && mHelloWorldChannel != null) {
         try {
-            Fling.FlingApi.sendMessage(mApiClient, mHelloWorldChannel.getNamespace(), message).setResultCallback(new ResultCallback<Status>() {
+            Flint.FlintApi.sendMessage(mApiClient, mHelloWorldChannel.getNamespace(), message).setResultCallback(new ResultCallback<Status>() {
                 @Override
                 public void onResult(Status result) {
                     if (!result.isSuccess()) {
@@ -364,10 +353,10 @@ mRemoteMediaPlayer.setOnMetadataUpdatedListener(new RemoteMediaPlayer.OnMetadata
     }
 });
 ```
-Once the sender application is connected to the receiver application, the media channel can be created using Fling.FlingApi.setMessageReceivedCallbacks:
+Once the sender application is connected to the receiver application, the media channel can be created using Flint.FlintApi.setMessageReceivedCallbacks:
 ```
 try {
-    Fling.FlingApi.setMessageReceivedCallbacks(mApiClient, mRemoteMediaPlayer.getNamespace(), mRemoteMediaPlayer);
+    Flint.FlintApi.setMessageReceivedCallbacks(mApiClient, mRemoteMediaPlayer.getNamespace(), mRemoteMediaPlayer);
 } catch (IOException e) {
     Log.e(TAG, "Exception while creating media channel", e);
 }
@@ -424,7 +413,7 @@ mRemoteMediaPlayer.pause(mApiClient).setResultCallback(new ResultCallback<MediaC
 ```
 
 ## Error handling
-It is very important for sender applications to handle all error callbacks and decide the best response for each stage of the Fling life cycle. The application can display error dialogs to the user or it can decide to tear down the connection to the receiver. Tearing down the connection has to be done in a particular sequence:
+It is very important for sender applications to handle all error callbacks and decide the best response for each stage of the Flint life cycle. The application can display error dialogs to the user or it can decide to tear down the connection to the receiver. Tearing down the connection has to be done in a particular sequence:
 ```
 private void teardown() {
     Log.d(TAG, "teardown");
@@ -432,9 +421,9 @@ private void teardown() {
         if (mApplicationStarted) {
             if (mApiClient.isConnected() || mApiClient.isConnecting()) {
                 try {
-                    Fling.FlingApi.stopApplication(mApiClient);
+                    Flint.FlintApi.stopApplication(mApiClient);
                     if (mHelloWorldChannel != null) {
-                        Fling.FlingApi.removeMessageReceivedCallbacks(mApiClient, mHelloWorldChannel.getNamespace());
+                        Flint.FlintApi.removeMessageReceivedCallbacks(mApiClient, mHelloWorldChannel.getNamespace());
                         mHelloWorldChannel = null;
                     }
                 } catch (IOException e) {
@@ -453,5 +442,4 @@ private void teardown() {
 
 # Sample apps
 Several Matchstick sample sender apps have been open sourced on GitHub.
-* Fling Videos Sample Sender for Android
-
+* Flint Videos Sample Sender for Android
