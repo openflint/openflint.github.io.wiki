@@ -5,7 +5,8 @@ In this overview, sender application or MatchStick application refers to an app 
 Since the libraries contribute resources, you cannot simply satisfy the dependencies by including their JAR files; instead you need to import them as library projects for your IDE.
 
 ## Download Library
-Download MatchStick Android Sender API with git, it contains MatchStick API, Android v7-appcompat and v7-mediarouter that are standard android support library.
+* Git Clone the [Flint Android Sender SDK project](https://github.com/openflint/flint-android-sender-sdk)
+* Add the **flint-android-sender-sdk**, **v7-appcompat** and **v7-mediarouter** library to your project. For setup instructions, read [Android Support Library Setup](http://developer.android.com/tools/support-library/setup.html) and be sure you follow the section about [Adding libraries with resources](http://developer.android.com/tools/support-library/setup.html#libs-with-res).
 
 ## Library dependencies
 The following libraries are required as dependencies for your app:
