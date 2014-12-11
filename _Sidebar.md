@@ -14,7 +14,7 @@
     * [Flashing Instructions](Flashing Instructions for Matchstick)
     * [Build Your Matchstick](Build Your Matchstick)
     * [Flashing Your Build](Flashing Your Build)
+    * [Setup Your Matchstick](Setup Your Matchstick)
     * [Setup USB Mode](Setup USB Mode for Matchstick)
     * [Supported Media](Supported Media for Matchstick)
-
 
