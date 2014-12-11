@@ -1,4 +1,4 @@
-iOS Setup Steps
+### iOS Setup Steps
 
 • Install Matchstick App from App Store or download from http://
 www.matchstick.tv/setup/
@@ -24,7 +24,7 @@ chose if it needs a password for connecting
 
 
 
-Android Setup Steps
+### Android Setup Steps
 
 • Install MatchStick App on your Android mobile device. Download address is
 http://www.matchstick.tv/setup/
