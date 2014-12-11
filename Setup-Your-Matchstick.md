@@ -1,25 +1,25 @@
 ### iOS Setup Steps
 
-• Install Matchstick App from App Store or download from http://
-www.matchstick.tv/setup/
-• Connect Matchstick dongle to your TV through HDMI port and set your TV
-display to the same HDMI.
-• Open WiFi settings on your IOS device, connect to WiFi with name like
-“Matchstick XXX”
-• Launch the MatchStick App and click “Setup a new matchstick” button
-• Click “Next” button when find a new MatchStick
-• The Setup process proceed on both TV and Android device. A 4-letter string
-will appear on the lower right corner of the TV screen. If the string is the same as
-the code display on Matchstick App.
-• Ensure the verification code on your TV is the same as the one on App screen
-• Click “Confirm” button to next page.
-• Input a name for your matchstick and click “Next” button
-• Choose your home WiFi connection in list and input password of the WiFi you
-chose if it needs a password for connecting
-• Click “Setup” button to setup the Matchstick.
-• Message “Setup is completed” will display on app screen
-• “Ready to fling” will display on your TV screen.
-• Change your device WIFI connection same Matchstick WIFI connection.
+• Install Matchstick App from App Store or download from http:// 
+www.matchstick.tv/setup/ 
+• Connect Matchstick dongle to your TV through HDMI port and set your TV 
+display to the same HDMI. 
+• Open WiFi settings on your IOS device, connect to WiFi with name like 
+“Matchstick XXX” 
+• Launch the MatchStick App and click “Setup a new matchstick” button 
+• Click “Next” button when find a new MatchStick 
+• The Setup process proceed on both TV and Android device. A 4-letter string 
+will appear on the lower right corner of the TV screen. If the string is the same as 
+the code display on Matchstick App. 
+• Ensure the verification code on your TV is the same as the one on App screen 
+• Click “Confirm” button to next page. 
+• Input a name for your matchstick and click “Next” button 
+• Choose your home WiFi connection in list and input password of the WiFi you 
+chose if it needs a password for connecting 
+• Click “Setup” button to setup the Matchstick. 
+• Message “Setup is completed” will display on app screen 
+• “Ready to fling” will display on your TV screen. 
+• Change your device WIFI connection same Matchstick WIFI connection. 
 • Enjoy now!
 
 
