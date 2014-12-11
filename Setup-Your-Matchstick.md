@@ -1,4 +1,4 @@
-### iOS Setup Steps
+## iOS Setup Steps
 
  * Install Matchstick App from App Store or download from http://www.matchstick.tv/setup/ 
  * Connect Matchstick dongle to your TV through HDMI port and set your TV display to the same HDMI. 
@@ -18,10 +18,7 @@
 
 
 
-
-
-
-### Android Setup Steps
+## Android Setup Steps
 
  * Install MatchStick App on your Android mobile device. Download address is http://www.matchstick.tv/setup/
  * Connect Matchstick dongle to your TV through HDMI port and set your TV display to the same HDMI.
