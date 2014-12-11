@@ -1,12 +1,12 @@
 ### iOS Setup Steps
 
-• Install Matchstick App from App Store or download from http:// 
+> * Install Matchstick App from App Store or download from http:// 
 www.matchstick.tv/setup/ 
-• Connect Matchstick dongle to your TV through HDMI port and set your TV 
+> * Connect Matchstick dongle to your TV through HDMI port and set your TV 
 display to the same HDMI. 
-• Open WiFi settings on your IOS device, connect to WiFi with name like 
+> * Open WiFi settings on your IOS device, connect to WiFi with name like 
 “Matchstick XXX” 
-• Launch the MatchStick App and click “Setup a new matchstick” button 
+> * Launch the MatchStick App and click “Setup a new matchstick” button 
 • Click “Next” button when find a new MatchStick 
 • The Setup process proceed on both TV and Android device. A 4-letter string 
 will appear on the lower right corner of the TV screen. If the string is the same as 
