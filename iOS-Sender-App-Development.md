@@ -5,7 +5,7 @@ In this document, sender application refers to an iOS app running on a mobile de
 The MatchStcik SDK supports iOS version 6 and later
 
 ## Download Library
-Download the MatchStcik iOS Sender API library. See the MatchStcik iOS API Reference for descriptions of all classes and methods.
+Download the MatchStcik [iOS Sender API library](http://openflint.github.io/flint-ios-sender-sdk/Matchstick.framework.zip). See the MatchStcik iOS API Reference for descriptions of all classes and methods. 
 
 Xcode setup
 In your Xcode project, set the Other Linker Flags to -ObjC .
@@ -212,5 +212,4 @@ Use the MSFKLoggerDelegate to customize how you handle log messages.
 @end
 
 ```
-
 
