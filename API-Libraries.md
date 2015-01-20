@@ -31,12 +31,11 @@ The reference provides API documentation for two types of applications:
 For sender apps, Flint supports development for the Android, iOS and HTML5 with the following documentation.
 * [Android API Reference](http://openflint.github.io/flint-android-sender-sdk/sdk_doc/index.html)
 * [iOS API Reference](http://openflint.github.io/flint-ios-sender-sdk/doc/html/index.html)
-* Web API Reference - coming soon
-* Other platforms - coming soon
+* [Web API Reference](https://github.com/openflint/flint-web-sdk/tree/gh-pages/doc/sender/en)
 
 ## Receiver App API Reference
 The receiver app is an web application running on the receiver device. The API is documented here:
-* Receiver API Reference - coming soon
+* [Receiver API Reference](https://github.com/openflint/flint-web-sdk/tree/gh-pages/doc/receiver/en)
 
 ***
 
