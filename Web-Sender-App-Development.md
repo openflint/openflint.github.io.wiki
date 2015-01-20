@@ -147,7 +147,6 @@ senderManager.on('customDataavailable', function(customData) {
     senderManager.disconnect(appInfo);
     ```
 
-And we have a couple of Web Sender apps based on the preview, please refer to:
-* Web Audio Visualizer: (https://github.com/openflint/audio-visualizer-sample)
+More sample code, please refer to:
 * Web Face Mask Game: (https://github.com/openflint/web-face-mask-game-demo)
-* Web Media Player Sample: (https://github.com/openflint/web-media-player-sample)
+* Screen Sharing Sample: (https://github.com/openflint/screen-sharing-sample)
