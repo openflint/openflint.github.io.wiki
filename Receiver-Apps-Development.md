@@ -1,77 +1,58 @@
-### How to use receiver SDK
-
-<pre><code>
-//instantiation
-var receiverManager = new ReceiverManager("your appid");
-
-//establish a message channel
-var messageChannel = receiverManager.createMessageChannel("your channel name");
-
-/**
- * message listener
- * senderId: sender identifier
- * message: a string in JSON format
- */
-messageChannel.on("message", function(senderId, message){
-    console.log("received message: ", message, "from ", senderId);
-    //todo: code here
-});
-
-/**
- * sender connected
- * senderId: sender identifier
- */
-messageChannel.on("senderConnected", function (senderId) {
-    //todo: code here
-});
-
-/**
- * sender disconnected
- * senderId: sender identifier
- */
-messageChannel.on("senderDisconnected", function (senderId) {
-    //todo: code here
-});
-
-//start event listener
+## use FlintReceiverManager
+```
+var receiverManager = new FlintReceiverManager(appid /* application ID */);
+// open FlintReceiverManager
 receiverManager.open();
-</code></pre> 
+// stop FlintReceiverManager
+receiverManager.close();
+```
 
-### How to use receiver SDK wrapper
-If the sender's platform is Android or iOS, please integrate the SDK wrapper in your application.
-<pre><code>
-//instantiation
-var receiverManager = new ReceiverManagerWrapper("your appid");
+## use communication link
 
-//create a MessageBus
-var messageBus = receiverManager.createMessageBus("your namespace");
+* create MessageBus
 
-/**
- * message listener
- * senderId: sender identifier
- * message: a string in JSON format
- */
-messageBus.on("message", function(senderId, message){
-    console.log("received message: ", message, "from ", senderId);
-    //todo: code here
-});
+    ```
+    var bus = null;
+    // create anonymous MessageBus
+    bus = receiverManager.createMessageBus();
+    // create named MessageBus
+    bus = receiverManager.createMessageBus('namespace');    
+    ```
+* listen event
 
-/**
- * sender connected
- * senderId: sender identifier
- */
-messageBus.on("senderConnected", function (senderId) {
-    //todo: code here
-});
+    ```
+    messageBus.on('message', function(message, senderId /* from which sender */) {
+        console.log(message);
+        console.log(senderId);
+    });
+    messageBus.on('senderConnected', function(senderId) {
+        console.log(senderId);
+    });
+    messageBus.on('senderDisconnected', function(senderId) {
+        console.log(senderId);
+    });
+    ```
+* send message
 
-/**
- * sender disconnected
- * senderId: sender identifier
- */
-messageBus.on("senderDisconnected", function (senderId) {
-    //todo: code here
-});
+    ```
+    messageBus.send('some message');
+    ```
 
-//start event listener
-receiverManager.open();
-</code></pre>
+## use WebRTC
+* create Peer
+
+    ```
+    var peer = senderManager.createPeer();
+    ```
+    
+* create data peer, sender could use FlintSenderManager.connectReceiverPeer() to connect with is.
+
+    ```
+    var dataPeer = receiverManager.createDataPeer();
+    ```
+
+* create media peer, sender could use FlintSenderManager.callReceiverPeer() to connect with is.
+
+    ```
+    var mediaPeer = receiverManager.createMediaPeer();
+    ```
