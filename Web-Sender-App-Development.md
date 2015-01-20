@@ -41,7 +41,7 @@ senderManager.on('customDataavailable', function(customData) {
 });
 ```
 
-## Use communication link
+## Establish communication 
 
 * create MessageBus
 
@@ -65,7 +65,7 @@ senderManager.on('customDataavailable', function(customData) {
     messageBus.send('some message');
     ```
 
-## use WebRTC
+## Use WebRTC
 * create Peer
 
     ```
