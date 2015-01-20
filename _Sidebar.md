@@ -9,7 +9,6 @@
         * [API Reference](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#api-reference)
         * [Sample Apps](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#sample-apps)
     * [Flint Protocol Docs](Flint Protocol Docs)
-        * Customized SDK
 * [Matchstick](Matchstick)
     * [Flashing Instructions](Flashing Instructions for Matchstick)
     * [Build Your Matchstick](Build Your Matchstick)
