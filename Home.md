@@ -64,4 +64,3 @@ http://localhost:9431/apps/~HelloWorld
     * [API Reference](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#api-reference)
     * [Sample Apps](https://github.com/openflint/openflint.github.io/wiki/API-Libraries#sample-apps)
 * [Flint Protocol Docs](Flint Protocol Docs)
-    * Developers Customized SDK Guide - Ongoing
