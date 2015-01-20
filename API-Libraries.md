@@ -2,10 +2,8 @@
 Here you can download the APIs that will enable your application to fling content to a large display connected to a flint receiver device. Flint provides developers both sender SDK and receiver SDK. Sender SDK will be provided on multiple platforms including HTML5, Android, iOS etc., and Receiver SDK is provided on Firefox OS in JavaScript. 
 
 ## Sender API libraries
-* Web Sender API: [Preview Web Sender SDK](https://github.com/openflint/flint-web-sender-sdk) is ongoing, and device discovery is not ready on Web Browser or Firefox OS. We are planing to provide Web Sender SDK as extension or addon for Web Browser, and since Firefox OS provides UDP Socket after B2G 2.1, we may provide JavaScript library for Firefox OS in short time. Now if you want to try the preview version, please include it in your web app:
-```html
-  <script src="//openflint.github.io/flint-web-sender-sdk/sender.js"></script>
-``` 
+* Web Sender API: Web Sender API is available for Firefox OS 2.2, Please download (https://openflint.github.io/flint-web-sdk/out/flint_sender_sdk.js) and add it in your Firefox OS app.
+ 
 * Android Sender API
     * Git Clone the [Flint Android Sender SDK project](https://github.com/openflint/flint-android-sender-sdk)
     * Add the **flint-android-sender-sdk**, **v7-appcompat** and **v7-mediarouter** library to your project. For setup instructions, read [Android Support Library Setup](http://developer.android.com/tools/support-library/setup.html) and be sure you follow the section about [Adding libraries with resources](http://developer.android.com/tools/support-library/setup.html#libs-with-res).
@@ -16,13 +14,11 @@ Here you can download the APIs that will enable your application to fling conten
 
 ## Receiver API library
 * Flint Receiver API
-    * No need to download to your web server, just include the JavaScript libraries URL into your apps. 
+    * Just include the JavaScript libraries URL into your receiver apps. 
     ```html
-        <script src="//openflint.github.io/flint-receiver-sdk/v1/receiver.js"></script>
-        <script src="//openflint.github.io/flint-receiver-sdk/v1/receiver_wrapper.js"></script>
+        <script src="//openflint.github.io/flint-web-sdk/out/flint_receiver_sdk.js"></script>
+        <script src="//openflint.github.io/flint-web-sdk/out/libs/mediaplayer.js"></script>
     ```
-    * The **receiver.js** library provides a ReceiverManager based on WebSocket to register your receiver app on Fling Daemon and a MessageChannel also based on WebSocket to communicate with senders without any data wrapper. 
-    * The **receiver_wrapper.js** library provides ReceiverManagerWrapper and MessageBus to make a namespace data wrapper atop the MessageChannel interface; It is used to work with Android/iOS Flint SDK.
 
 ***
 
