@@ -148,5 +148,5 @@ senderManager.on('customDataavailable', function(customData) {
     ```
 
 More sample code, please refer to:
-* Web Face Mask Game: (https://github.com/openflint/web-face-mask-game-demo)
-* Screen Sharing Sample: (https://github.com/openflint/screen-sharing-sample)
+* Web Face Mask Game: https://github.com/openflint/web-face-mask-game-demo
+* Camera Sharing: https://github.com/openflint/camera-sharing
