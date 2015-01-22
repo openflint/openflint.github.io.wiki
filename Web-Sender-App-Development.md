@@ -1,4 +1,4 @@
-Currently Web Sender Apps are available on Firefox OS 2.2. Please download (https://openflint.github.io/flint-web-sdk/out/flint_sender_sdk.js) and add it to Firefox OS app project.
+Currently Web Sender Apps are available on Firefox OS 2.2. Please download [flint_sender_sdk.js](https://openflint.github.io/flint-web-sdk/out/flint_sender_sdk.js) and add it to Firefox OS app project.
 
 ## Device Discovery
 
