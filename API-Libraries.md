@@ -40,6 +40,9 @@ The receiver app is an web application running on the receiver device. The API i
 ***
 
 # Sample apps
+* **Flint Player**: The default receiver media player provided by openflint team
+    * Author: [openflint](https://github.com/openflint)
+    * Project: https://github.com/openflint/flint-player
 * **Android Dice Game Demo**: Shaking your phone to roll the dice on the big screen
     * Author: [wangxianfeng](https://github.com/xianfengwang)
     * Project: https://github.com/openflint/dice-game-demo
