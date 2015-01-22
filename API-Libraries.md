@@ -64,3 +64,9 @@ The receiver app is an web application running on the receiver device. The API i
 * **Camera Sharing**: To share Firefox OS phone webcam to the Matchstick dongle with WebRTC technology
     * Author: [jianglu](https://github.com/jianglu)
     * Project: https://github.com/openflint/camera-sharing
+* **FlintXBMC**: FlintXBMC is based on [Kodi](http://kodi.tv) with Flint SDK integrated
+    * Author: [wudongyang](https://github.com/wudongyang)
+    * Project: https://github.com/wudongyang/flintxbmc
+* **Video Streaming for Firefox OS**
+    * Author: [fabricedesre](https://github.com/fabricedesre)
+    * Project: https://github.com/fabricedesre/matchstick
