@@ -2,7 +2,7 @@
 Here you can download the APIs that will enable your application to fling content to a large display connected to a flint receiver device. Flint provides developers both sender SDK and receiver SDK. Sender SDK will be provided on multiple platforms including HTML5, Android, iOS etc., and Receiver SDK is provided on Firefox OS in JavaScript. 
 
 ## Sender API libraries
-* Web Sender API: Web Sender API is available for Firefox OS 2.2, Please download (https://openflint.github.io/flint-web-sdk/out/flint_sender_sdk.js) and add it in your Firefox OS app.
+* Web Sender API: Web Sender API is available for Firefox OS 2.2, Please download [flint_sender_sdk.js](https://openflint.github.io/flint-web-sdk/out/flint_sender_sdk.js) and add it in your Firefox OS app.
  
 * Android Sender API
     * Git Clone the [Flint Android Sender SDK project](https://github.com/openflint/flint-android-sender-sdk)
