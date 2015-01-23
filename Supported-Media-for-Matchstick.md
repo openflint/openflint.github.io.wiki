@@ -15,7 +15,6 @@ Matchstick receiver applications support the following:
     * MKV
     * AVI
     * 3GP
-    * WAV
     * FLV/F4V
     * MPEG2TS/PS
 * Audio Container
