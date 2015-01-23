@@ -13,10 +13,17 @@ Matchstick receiver applications support the following:
     * WebM
     * MOV
     * MKV
+    * AVI
+    * 3GP
+    * WAV
+    * FLV/F4V
+    * MPEG2TS/PS
 * Audio Container
     * AAC
     * OGG
     * MP3
+    * FLAC
+    * AMR
 * Streaming protocols
     * HTTP
     * RTSP
@@ -28,6 +35,7 @@ Matchstick receiver applications support the following:
 * Video Codecs
     * H.264 High Profile Level 4.1, 4.2 and 5
     * VP8
+    * VP9 (Software decoder only)
 * Audio Codecs
     * HE-AAC
     * LC-AAC
