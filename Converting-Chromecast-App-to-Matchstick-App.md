@@ -58,3 +58,72 @@ https://github.com/openflint/flint-web-sdk
 * Simple code of a media player app:
 
 https://github.com/openflint/simple-player-demo
+
+# iOS
+* Import library of Matchstick SDK(https://github.com/openflint/flint-ios-sender-sdk)：
+    * MatchStick framework
+    * MediaAccessibility.framework (for iOS 6 and later)
+    * CoreText.framework (for iOS 6 and later)
+    * libicucore.dylib (for iOS 6 and later)
+    * CFNetwork.framework (for iOS 6 and later)
+    * Security.framework (for iOS 6 and later)
+    * Foundation.framework (for iOS 6 and later)
+* Modify all of package names of chromecast to Matchstick APIs, such as：
+```
+    GCKApplicationMetadata -> MSFKApplicationMetadata
+    GCKCastChannel -> MSFKFlintChannel
+    GCKDevice -> MSFKDevice
+    GCKDeviceManager -> MSFKDeviceManager
+    GCKDeviceScanner -> MSFKDeviceScanner
+    GCKError -> MSFKError
+    GCKImage -> MSFKImage
+    GCKJSONUtils -> MSFKJSONUtils
+    GCKLogger -> MSFKLogger
+    GCKMediaControlChannel -> MSFKMediaControlChannel
+    GCKMediaInformation -> MSFKMediaInformation
+    GCKMediaMetadata -> MSFKMediaMetadata
+    GCKMediaStatus -> MSFKMediaStatus
+    GCKNSDictionary+TypedValueLookup -> MSFKNSDictionary+TypedValueLookup
+    GCKSenderApplicationInfo -> MSFKSenderApplicationInfo
+    GoogleCast -> Flint
+```
+
+* We need set Application's ID first. The Id can be one of them:
+    * Start with "~": Sender app will use flint internal IPC mechanism to communicate with receiver app.
+    * Not start with "~": Standard DIAL application ID, Sender app will use customized IPC like raw socket or cloud service to communicate with receiver app.
+For example:
+```
+    self.deviceManager = [[MSFKDeviceManager alloc] initWithDevice:selectedDevice
+                               clientPackageName:appIdentifier];
+    self.deviceManager.delegate = self;
+    self.deviceManager.appId = @"~flintplayer";
+````
+
+* When launching receiver app, the Receiver App ID should be replaced with real URL address, such as:
+```
+    [self.deviceManager launchApplication:@"E9C6F80E"
+                            relaunchIfRunning:NO]; ->
+    [self.deviceManager launchApplication:@"http://openflint.github.io/flint-player/player.html"
+                            relaunchIfRunning:NO];
+```
+
+* Modity Delegate's Name:
+```
+    - (void)deviceManager:(GCKDeviceManager *)deviceManager
+        didConnectToCastApplication:(GCKApplicationMetadata *)applicationMetadata
+                          sessionID:(NSString *)sessionID
+                launchedApplication:(BOOL)launchedApplication;
+->
+    - (void)deviceManager:(MSFKDeviceManager *)deviceManager
+       didConnectToFlintApplication:(MSFKApplicationMetadata *)applicationMetadata
+                launchedApplication:(BOOL)launchedApplication;
+```
+
+* Need make a new receiver app with our receiver SDK:
+
+https://github.com/openflint/flint-web-sdk
+
+* Simple code of a media player app:
+
+https://github.com/openflint/fling_videos_sender_ios
+
