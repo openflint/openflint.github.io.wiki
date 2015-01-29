@@ -52,7 +52,9 @@ For example:
     Cast.CastApi.launchApplication(mApiClient, “CC1AD845”, relaunchIfRunning) -> Flint.FlintApi.launchApplication(mApiClient, “http://openflint.github.io/flint-player/player.html”, relaunchIfRunning)
 ```
 * Need make a new receiver app with Matchstick Receiver SDK:
+
 https://github.com/openflint/flint-web-sdk 
 
 * Simple code of a media player app:
+
 https://github.com/openflint/simple-player-demo
