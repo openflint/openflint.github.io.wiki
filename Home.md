@@ -6,6 +6,13 @@
 
 For laptop users, please install [Nodejs](http://nodejs.org) and [CoffeeScript](http://coffeescript.org) at first, and then get Fling Daemon source code and run:
 ``` bash
+# Install nodejs and coffee-script before running fling daemon
+wget http://nodejs.org/dist/v0.10.30/node-v0.10.30-linux-x64.tar.gz
+sudo tar xf node-v0.10.30-linux-x64.tar.gz -C /opt/
+echo "export PATH=/opt/node-v0.10.30-linux-x64/bin:\$PATH" >> ~/bash.rc
+source ~/.bashrc
+sudo npm install -g coffee-script
+
 git clone git://github.com/openflint/flingd-coffee.git
 cd flingd-coffee; npm install
 # export RECEIVER_CONTAINER=firefox if you want to use Firefox as receiver app browser
