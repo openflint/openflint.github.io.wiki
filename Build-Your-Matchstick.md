@@ -1,4 +1,27 @@
 To build up your Matchstick, please get the source code of Matchstick at first:
+#### Initializing the Build Environment on Ubuntu 12.04 LTS
+You will need a 64-bit version of Ubuntu. Ubuntu 12.04 is recommended. Building using other versions of Ubuntu is not tested.
+```
+# Install build essential packages
+sudo apt-get install openjdk-7-jdk gcc g++ gcc-multilib g++-4.6-multilib
+sudo apt-get install git gnupg flex bison gperf build-essential zip curl libc6-dev libncurses5-dev:i386 x11proto-core-dev libx11-dev:i386 libreadline6-dev:i386 libgl1-mesa-glx:i386 libgl1-mesa-dev g++-multilib mingw32 tofrodos python-markdown libxml2-utils xsltproc zlib1g-dev:i386 
+sudo apt-get install autoconf2.13 ccache
+sudo ln -s /usr/lib/i386-linux-gnu/mesa/libGL.so.1 /usr/lib/i386-linux-gnu/libGL.so
+
+# Install python virtualenv
+sudo apt-get install python-pip
+sudo pip install --upgrade setuptools
+sudo pip install --upgrade pip
+sudo pip install virtualenv
+
+# Install nodejs and coffee-script
+wget http://nodejs.org/dist/v0.10.30/node-v0.10.30-linux-x64.tar.gz
+sudo tar xf node-v0.10.30-linux-x64.tar.gz -C /opt/
+echo "export PATH=/opt/node-v0.10.30-linux-x64/bin:\$PATH" >> ~/bash.rc
+source ~/.bashrc
+sudo npm install -g coffee-script
+```
+
 #### Get start
 Clone the flingone B2G repository, use git:
 ```
